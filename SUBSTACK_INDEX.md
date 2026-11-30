@@ -1,4 +1,4 @@
-# Arcstone Research — Substack Index (`founderarcstoneos.substack.com`)
+﻿# Arcstone Research — Substack Index (`founderarcstoneos.substack.com`)
 
 > **Master Anchor:** `A-77-DELTA-SHIELD-LOCKED` · **Canonical Publication:** [founderarcstoneos.substack.com](https://founderarcstoneos.substack.com/) · **Profile Root:** [`README.md`](./README.md)  
 > **Coverage:** 138 Published Posts (February 16, 2026 – November 26, 2026) · **Scope:** Non-normative expository, architectural, and synthesis essays supporting the Arcstone Computational Spine (ACS). All links below are verified directly against the canonical `posts.csv` slug export.
@@ -199,13 +199,3 @@
 - **2026-02-16** — [An Orientation for Readers: Scope, Epistemic Discipline, and What This Publication Is](https://founderarcstoneos.substack.com/p/an-orientation-for-readers-scope)
 - **2026-02-23** — [Why Boundary Loss Is So Hard to Reverse](https://founderarcstoneos.substack.com/p/why-boundary-loss-is-so-hard-to-reverse)
 - **2026-06-15** — [The Real AI Revolution May Be Exploration](https://founderarcstoneos.substack.com/p/the-real-ai-revolution-may-be-exploration)
-- **2026-06-11** — [Guided Shots in the Dark](https://founderarcstoneos.substack.com/p/guided-shots-in-the-dark)
-- **2026-04-27** — [The System That Doesn’t Act](https://founderarcstoneos.substack.com/p/the-system-that-doesnt-act)
-- **2026-04-22** — [Why Legitimacy Cannot Be Optimized](https://founderarcstoneos.substack.com/p/why-legitimacy-cannot-be-optimized)
-- **2026-04-17** — [The Point You Can’t Come Back From](https://founderarcstoneos.substack.com/p/the-point-you-cant-come-back-from)
-- **2026-04-16** — [Before You Can Act, Something Else Has Already Decided](https://founderarcstoneos.substack.com/p/before-you-can-act-something-else)
-- **2026-03-30** — [The Permission Problem](https://founderarcstoneos.substack.com/p/the-permission-problem-d3d)
-- **2026-03-13** — [The Next Architecture of Intelligence](https://founderarcstoneos.substack.com/p/the-next-architecture-of-intelligence)
-- **2026-03-12** — [Intelligence Before Optimization](https://founderarcstoneos.substack.com/p/intelligence-before-optimization)
-- **2026-03-11** — [When Optimization Meets Irreversibility](https://founderarcstoneos.substack.com/p/when-optimization-meets-irreversibility)
-- **2026-03-10** — [The Objective Function Bottleneck](https://founderarcstoneos.substack.com/p/the-objective-function-bottleneck)
