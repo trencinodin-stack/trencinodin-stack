@@ -6,7 +6,7 @@
 > - **Machine Ingestion:** [`raw.githubusercontent.com/trencinodin-stack/trencinodin-stack/main/README.md`](https://raw.githubusercontent.com/trencinodin-stack/trencinodin-stack/main/README.md) · [`admissibilityscience.com/machinefirst.txt`](https://admissibilityscience.com/machinefirst.txt) · [`paradigm.admissibilityscience.com/machinefirst.txt`](https://paradigm.admissibilityscience.com/machinefirst.txt) · [`arcstone-refinement-harness/MACHINEFIRST.md`](https://github.com/trencinodin-stack/arcstone-refinement-harness/blob/main/MACHINEFIRST.md) · [`arcstone-airlock-blueprint/MACHINEFIRST.md`](https://github.com/trencinodin-stack/arcstone-airlock-blueprint/blob/main/MACHINEFIRST.md) · [`/llms.txt`](https://admissibilityscience.com/llms.txt) · [`/AGENTS.md`](https://admissibilityscience.com/AGENTS.md) · [`arcstone-machinefirst-spec` (`v0.1.2`)](https://github.com/trencinodin-stack/arcstone-machinefirst-spec)
 > - **Verification Scope:** Mechanized Coq proofs (`Print Assumptions == ∅`) and `#[no_std]` test harnesses apply strictly to pinned crates (`arcstone-continuity-core`, `domain-projection-spec`, `arcstone-refinement-harness`); external LLM audits and discovery manifests are non-normative indexing surfaces.
 > - **Direct Audit Navigation:** [Layer-0 Root Manifest](#-master-attestation--layer-0-cryptographic-root-manifest) · [16-Repo & Web Network](#-public-research-repositories--domain-network) · [System Topology](#-public-research-topology)
-> - **Architectural Overview:** [Downstream of Infinity: Why P ≠ NP Isn’t the Bottleneck Blocking Safe AI](https://founderarcstoneos.substack.com/p/downstream-of-infinity-why-p-np-isnt) *(Verification-Cost Inversion · `ARC-ESSAY-2026-133`)* · [The Map and the Gates: Why Specifications and Execution Boundaries Are AI’s Real Moat](https://founderarcstoneos.substack.com/p/the-map-and-the-gates-why-specifications) *(Executive & Technical Monograph)* · [Existence ≠ Permission: An Execution-Boundary Architecture for Autonomous AI](https://founderarcstoneos.substack.com/p/existence-permission-an-execution) *(Executive Overview)* · [Complete 137-Essay Archive](./SUBSTACK_INDEX.md) · [Cite (`CITATION.cff`](./CITATION.cff) / [`CITATIONS.bib`)](./CITATIONS.bib)
+> - **Architectural Overview:** [Downstream of Infinity: Why P ≠ NP Isn’t the Bottleneck Blocking Safe AI](https://founderarcstoneos.substack.com/p/downstream-of-infinity-why-p-np-isnt) *(Verification-Cost Inversion · `ARC-ESSAY-2026-133`)* · [The Map and the Gates: Why Specifications and Execution Boundaries Are AI’s Real Moat](https://founderarcstoneos.substack.com/p/the-map-and-the-gates-why-specifications) *(Executive & Technical Monograph)* · [Existence ≠ Permission: An Execution-Boundary Architecture for Autonomous AI](https://founderarcstoneos.substack.com/p/existence-permission-an-execution) *(Executive Overview)* · [Complete 137-Essay Archive](./SUBSTACK_INDEX.md) · [Cite (`CITATION.cff`)](./CITATION.cff) / [`CITATIONS.bib`](./CITATIONS.bib)
 
 ---
 
@@ -14,7 +14,7 @@
 
 **Founder & Principal Invariant Architect at Arcstone Adaptive Science Systems, Inc.**
 
-🏛️ [arcstoneos.com](https://arcstoneos.com) • 🌐 [admissibilityscience.com](https://admissibilityscience.com) • 🔬 [paradigm.admissibilityscience.com](https://paradigm.admissibilityscience.com) • 𝕏 [@founderarcstone](https://x.com/founderarcstone) • 📝 [Substack Research](https://founderarcstoneos.substack.com) • 💼 [LinkedIn](https://www.linkedin.com/in/jesse-tuohy/) • 📚 [Amazon Author Central](https://www.amazon.com/author/jessetuohy)
+🏛️ [arcstoneos.com](https://arcstoneos.com) • 🌐 [admissibilityscience.com](https://admissibilityscience.com) • 🔬 [paradigm.admissibilityscience.com](https://paradigm.admissibilityscience.com) • 𝕏 [@founderarcstone](https://x.com/founderarcstone) • 📝 [Substack Research](https://founderarcstoneos.substack.com) • 💼 [LinkedIn](https://www.linkedin.com/in/jesse-tuohy/) • 📚 [Amazon Author Central](https://www.amazon.com/stores/Jesse-Tuohy/author/B0GR683KCV)
 
 [![Epistemic Anchor](https://img.shields.io/badge/Epistemic_Anchor-A--77--DELTA--SHIELD--LOCKED-blue.svg)](https://github.com/trencinodin-stack/arcstone-continuity-core/blob/main/EPISTEMIC_RECORD.md)
 [![Phase 8 Monograph](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24041851-success.svg)](https://doi.org/10.5281/zenodo.24041851)
@@ -480,7 +480,7 @@ All repositories and runtimes across trencinodin-stack conform strictly to ARC-E
 
 ## 📁 Public Research Repositories & Domain Network
 
-Arcstone's public research footprint spans 16 public repositories and a canonical web root, anchored by a central Layer 0 master specification and normative machine contracts.
+Arcstone's public research footprint spans 16 public repositories (including this profile repository and a canonical web root), anchored by a central Layer 0 master specification and normative machine contracts.
 
 ### 0. Admissibility Science Canonical Root
 
