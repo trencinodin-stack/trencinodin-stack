@@ -12,7 +12,7 @@
 >
 > * **Direct Audit Navigation:** [Canonical Root Manifest](#-master-attestation--canonical-root-manifest) · [16-Repo & Web Network](#-public-research-repositories--domain-network) · [System Topology](#-public-research-topology) · [Substack Index (`SUBSTACK_INDEX.md`)](./SUBSTACK_INDEX.md)
 >
-> * **Essays & Citations:** [Substack Essay Index (`SUBSTACK_INDEX.md`)](./SUBSTACK_INDEX.md) · [Cite (`CITATION.cff`)](./CITATION.cff) / [`CITATIONS.bib`](./CITATIONS.bib)
+* **Essays & Citations:** [Substack Essay Index (`SUBSTACK_INDEX.md`)](./SUBSTACK_INDEX.md) · [External Contributions (`EXTERNAL_CONTRIBUTIONS.md`)](./EXTERNAL_CONTRIBUTIONS.md) · [Cite (`CITATION.cff`)](./CITATION.cff) / [`CITATIONS.bib`](./CITATIONS.bib)
 
 # Hi there, I'm Jesse Tuohy 👋 (@trencinodin-stack)
 
@@ -688,3 +688,6 @@ A downstream research laboratory testing closed-loop adaptive proposal generatio
 │ fr Producer Lab]   │ │[Replay/Ingress Lab]│
 └────────────────────┘ └────────────────────┘
 ```
+## 🌐 External Contributions & Reviews
+
+Third-party pull requests, bug reports, and independent technical reviews outside the `trencinodin-stack` canonical release manifest are documented in [`EXTERNAL_CONTRIBUTIONS.md`](./EXTERNAL_CONTRIBUTIONS.md). External items carry their own repository status and do not confer Arcstone proof or canonical conformance standing.
