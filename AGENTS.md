@@ -1,0 +1,13 @@
+# Agent Instructions for `trencinodin-stack`
+
+## Scope & Verification Rules
+
+- Treat `README.md` as the ecosystem map and treat claims as verified only where explicitly scoped.
+- Keep `trencinodin-stack` canonical releases, proofs, and harnesses distinct from `EXTERNAL_CONTRIBUTIONS.md` (third-party PRs, issues, and reviews).
+- Do not treat open PRs or open issues as merged or resolved unless explicitly verified in the source thread/commit.
+- Do not infer formal proof standing (`Print Assumptions == ∅`) or refinement standing for repositories, tests, manifests, or external items that do not have scoped proof backing.
+
+## Editing & Hygiene
+
+- Keep links intact and use relative paths for files within this repository (`./README.md`, `./EXTERNAL_CONTRIBUTIONS.md`, `./SUBSTACK_INDEX.md`, `./CITATION.cff`, `./CITATIONS.bib`).
+- Record point-in-time statuses accurately when updating `EXTERNAL_CONTRIBUTIONS.md`.
