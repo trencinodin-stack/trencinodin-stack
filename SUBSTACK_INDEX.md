@@ -1,13 +1,14 @@
 # Arcstone Research — Substack Index (`founderarcstoneos.substack.com`)
 
 > **Master Anchor:** `A-77-DELTA-SHIELD-LOCKED` · **Canonical Publication:** [founderarcstoneos.substack.com](https://founderarcstoneos.substack.com/) · **Profile Root:** [`README.md`](./README.md)  
-> **Coverage:** 139 Published Posts (February 16, 2026 – December 3, 2026) · **Scope:** Non-normative expository, architectural, and synthesis essays supporting the Arcstone Computational Spine (ACS). Links and dates are maintained alongside the canonical `posts.csv` export (138 prior rows; `type = newsletter`, `is_published = True`, plus new December 2026 publication).
+> **Coverage:** 140 Published Posts (February 16, 2026 – December 7, 2026) · **Scope:** Non-normative expository, architectural, and synthesis essays supporting the Arcstone Computational Spine (ACS). Links and dates are maintained alongside the canonical `posts.csv` export (138 prior rows; `type = newsletter`, `is_published = True`, plus December 2026 publications).
 
 ---
 
 ## 🧭 Curated Reading Tracks
 
 ### Track 1: Start Here — Executive Overviews & Core Thesis
+- **2026-12-07** — [The Computational Gate](https://founderarcstoneos.substack.com/p/the-computational-gate) *(AI, formal verification, and the separation of intellectual barriers from institutional barriers: conceptual and institutional inquiry into artifact-first pathways, permissionless entry vs. demanding verification, internal construction vs. external acceptance, and what a passing check fails to establish)*
 - **2026-12-03** — [The AI-Augmented Systems Polymath: A New Model of Cognitive Work](https://founderarcstoneos.substack.com/p/the-ai-augmented-systems-polymath) *(Conceptual Synthesis: how pairing fast AI-assisted drafting with deterministic checks shifts human leverage from manual syntax to invariant framing, seam intuition, and adversarial auditing across the Verification Flywheel)*
 - **2026-11-26** — [The Polymathic Systems Mindset: Fusing Pure Math, Bare-Metal Code, and AI Governance](https://founderarcstoneos.substack.com/p/the-polymathic-systems-mindset-fusing) *(Release 3 of 3 — Non-Normative Synthesis: connecting order-theoretic join-semilattices `(L, ∨)`, `#![no_std]` Rust execution gates `arcstone-continuity-core v1.3.1-exec` (`M_alloc = 0, S_max ≤ 4096 B, τ_override ≤ 11.99 ms`) checked offline in Coq 8.18.0 (`Print Assumptions == ∅` relative to the Coq kernel), bounded financial/physical controls (`D(a) = DENY ⇒ Δ_external(a) = 0, C_ops = 0`), and deterministic MCP discovery surfaces anchored to `A-77-DELTA-SHIELD-LOCKED` · `ARC-ESSAY-2026-137`)*
 - **2026-11-26** — [The Map, the Gate, and the Physics of Machine Authority](https://founderarcstoneos.substack.com/p/the-map-the-gate-and-the-physics) *(Release 2 of 3 — Non-Normative Synthesis: unifying formal specification maps, deterministic `#![no_std]` execution gates, and physical actuation boundaries across the Arcstone Computational Spine · `ARC-ESSAY-2026-136`)*
@@ -63,9 +64,10 @@
 
 ---
 
-## 📚 Complete Chronological Archive (139 Published Posts)
+## 📚 Complete Chronological Archive (140 Published Posts)
 
-### December 2026 (1 Post)
+### December 2026 (2 Posts)
+- **2026-12-07** — [The Computational Gate](https://founderarcstoneos.substack.com/p/the-computational-gate)
 - **2026-12-03** — [The AI-Augmented Systems Polymath: A New Model of Cognitive Work](https://founderarcstoneos.substack.com/p/the-ai-augmented-systems-polymath)
 
 ### November 2026 (42 Posts)
