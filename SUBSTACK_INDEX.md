@@ -1,7 +1,7 @@
 # Arcstone Research — Substack Index (`founderarcstoneos.substack.com`)
 
 > **Master Anchor:** `A-77-DELTA-SHIELD-LOCKED` · **Canonical Publication:** [founderarcstoneos.substack.com](https://founderarcstoneos.substack.com/) · **Profile Root:** [`README.md`](./README.md)  
-> **Coverage:** 145 Published Posts (February 16, 2026 – December 10, 2026) · **Scope:** Non-normative expository, architectural, and synthesis essays supporting the Arcstone Computational Spine (ACS). Links and dates are maintained alongside the canonical `posts.csv` export (138 prior rows; `type = newsletter`, `is_published = True`, plus December 2026 publications).
+> **Coverage:** 146 Published Posts (February 16, 2026 – December 10, 2026) · **Scope:** Non-normative expository, architectural, and synthesis essays supporting the Arcstone Computational Spine (ACS). Links and dates are maintained alongside the canonical `posts.csv` export (138 prior rows; `type = newsletter`, `is_published = True`, plus December 2026 publications).
 
 ---
 
@@ -9,6 +9,7 @@
 
 ### Track 1: Start Here — Executive Overviews & Core Thesis
 - **2026-12-10** — [The Deterministic Industrial Revolution: Why AI Needs Circuit Breakers Before It Can Run the Real World](https://founderarcstoneos.substack.com/p/the-deterministic-industrial-revolution) *(Non-normative commentary and conceptual framing on the two-step industrial rhythm—Wave 1 capability/drafting vs. Wave 2 Deterministic Admissibility—before high-consequence real-world execution, contrasting implementation conformance I ⊑ S with human semantic adequacy S ≈ R under boundary invariant D(a) = DENY ⇒ Δ_external(a) = 0, and examining Verification-Cost Inversion (VCI); formal checks and resource bounds M_alloc = 0 B, S_max ≤ 4096 B, τ_override ≤ 11.99 ms, C_ops = 0 apply strictly to pinned Path A reference artifacts and refinement harnesses via Coq 8.18.0, Charon, and Aeneas, and not as a formal proof, legal advice, runtime certification, or universal guarantee)*
+- **2026-12-10** — [Who Gets the Hours That AI Saves?](https://founderarcstoneos.substack.com/p/who-gets-the-hours-that-ai-saves) *(Expository essay examining why cheaper routine work does not automatically produce shorter hours or uniform outcomes across hourly, salaried, full-time/part-time, physical/shift, and desk roles)*
 - **2026-12-09** — [The Inverted Download: Deterministic Boundaries Over Passive AI](https://founderarcstoneos.substack.com/p/the-inverted-download-what-the-matrix) *(Non-normative commentary and conceptual framing on inverting The Matrix's passive skill-download metaphor into a three-step workflow—Human Intent S ≈ R, AI Synthesis, and Deterministic Checks I ⊑ S—where humans act as Invariant Architects and hold operational accountability while deterministic gates enforce invariants such as D(a) = DENY ⇒ Δ_external(a) = 0; formal checks and resource bounds apply strictly to pinned Path A reference artifacts, and not a formal proof, legal advice, runtime certification, or canonical conformance claim)*
 - **2026-12-08** — [Verification Remorse: Why a Green Checkmark Isn't the End of the Story](https://founderarcstoneos.substack.com/p/verification-remorse-why-a-green) *(Non-normative expository commentary on why passing a test, type check, or formal proof does not automatically settle real-world intent or live execution state, examining four layers—implementation vs. specification, human intent, provenance/drift, and live execution state—and why machine speed makes the gap easier to overlook; not a formal specification, mathematical or runtime proof, or conformance/certification claim, and makes no guaranteed outcome claims)*
 - **2026-12-08** — [The Hidden Discipline Unifying AI Safety, Security, and Systems Engineering](https://founderarcstoneos.substack.com/p/the-hidden-discipline-unifying-ai) *(Non-normative expository commentary on how Database, Security, Platform, and AI engineering converge around a pre-commit execution boundary (`Proposer → Gate → Commit`), why local fixes like rate caps or isolated approval queues often leave the underlying boundary unnamed, and how teams can test a narrow boundary on a single workflow without over-engineering; not a formal proof, specification, or guarantee)*
@@ -69,9 +70,10 @@
 
 ---
 
-## 📚 Complete Chronological Archive (145 Published Posts)
+## 📚 Complete Chronological Archive (146 Published Posts)
 
-### December 2026 (7 Posts)
+### December 2026 (8 Posts)
+- **2026-12-10** — [Who Gets the Hours That AI Saves?](https://founderarcstoneos.substack.com/p/who-gets-the-hours-that-ai-saves) *(Why cheaper routine work affects hourly, salaried, and physical jobs differently—and what stays scarce when AI handles the busywork; examining saved hours, pay and benefits structures, expectation creep, and desk vs. physical/shift constraints)*
 - **2026-12-10** — [The Deterministic Industrial Revolution: Why AI Needs Circuit Breakers Before It Can Run the Real World](https://founderarcstoneos.substack.com/p/the-deterministic-industrial-revolution)
 - **2026-12-09** — [The Inverted Download: Deterministic Boundaries Over Passive AI](https://founderarcstoneos.substack.com/p/the-inverted-download-what-the-matrix)
 - **2026-12-08** — [Verification Remorse: Why a Green Checkmark Isn't the End of the Story](https://founderarcstoneos.substack.com/p/verification-remorse-why-a-green)
