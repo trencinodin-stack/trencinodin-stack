@@ -1,13 +1,14 @@
 # Arcstone Research — Substack Index (`founderarcstoneos.substack.com`)
 
 > **Master Anchor:** `A-77-DELTA-SHIELD-LOCKED` · **Canonical Publication:** [founderarcstoneos.substack.com](https://founderarcstoneos.substack.com/) · **Profile Root:** [`README.md`](./README.md)  
-> **Coverage:** 143 Published Posts (February 16, 2026 – December 8, 2026) · **Scope:** Non-normative expository, architectural, and synthesis essays supporting the Arcstone Computational Spine (ACS). Links and dates are maintained alongside the canonical `posts.csv` export (138 prior rows; `type = newsletter`, `is_published = True`, plus December 2026 publications).
+> **Coverage:** 144 Published Posts (February 16, 2026 – December 9, 2026) · **Scope:** Non-normative expository, architectural, and synthesis essays supporting the Arcstone Computational Spine (ACS). Links and dates are maintained alongside the canonical `posts.csv` export (138 prior rows; `type = newsletter`, `is_published = True`, plus December 2026 publications).
 
 ---
 
 ## 🧭 Curated Reading Tracks
 
 ### Track 1: Start Here — Executive Overviews & Core Thesis
+- **2026-12-09** — [The Inverted Download: Deterministic Boundaries Over Passive AI](https://founderarcstoneos.substack.com/p/the-inverted-download-what-the-matrix) *(Non-normative commentary and conceptual framing on inverting The Matrix's passive skill-download metaphor into a three-step workflow—Human Intent S ≈ R, AI Synthesis, and Deterministic Checks I ⊑ S—where humans act as Invariant Architects and hold operational accountability while deterministic gates enforce invariants such as D(a) = DENY ⇒ Δ_external(a) = 0; formal checks and resource bounds apply strictly to pinned Path A reference artifacts, and not a formal proof, legal advice, runtime certification, or canonical conformance claim)*
 - **2026-12-08** — [Verification Remorse: Why a Green Checkmark Isn't the End of the Story](https://founderarcstoneos.substack.com/p/verification-remorse-why-a-green) *(Non-normative expository commentary on why passing a test, type check, or formal proof does not automatically settle real-world intent or live execution state, examining four layers—implementation vs. specification, human intent, provenance/drift, and live execution state—and why machine speed makes the gap easier to overlook; not a formal specification, mathematical or runtime proof, or conformance/certification claim, and makes no guaranteed outcome claims)*
 - **2026-12-08** — [The Hidden Discipline Unifying AI Safety, Security, and Systems Engineering](https://founderarcstoneos.substack.com/p/the-hidden-discipline-unifying-ai) *(Non-normative expository commentary on how Database, Security, Platform, and AI engineering converge around a pre-commit execution boundary (`Proposer → Gate → Commit`), why local fixes like rate caps or isolated approval queues often leave the underlying boundary unnamed, and how teams can test a narrow boundary on a single workflow without over-engineering; not a formal proof, specification, or guarantee)*
 - **2026-12-07** — [Throttled, Gated, or Exposed: The Three Traps of Modern Automation](https://founderarcstoneos.substack.com/p/throttled-gated-or-exposed-the-three) *(Non-normative expository commentary on why ad-hoc workarounds fall short when state shifts before commit, contrasting throttled, manually gated, and exposed automation patterns against a fourth option: naming the boundary, defining explicit invariants, and gating execution deterministically starting with one real workflow; not a specification, formal proof, or conformance claim, and makes no guaranteed outcome claims)*
@@ -67,9 +68,10 @@
 
 ---
 
-## 📚 Complete Chronological Archive (143 Published Posts)
+## 📚 Complete Chronological Archive (144 Published Posts)
 
-### December 2026 (5 Posts)
+### December 2026 (6 Posts)
+- **2026-12-09** — [The Inverted Download: Deterministic Boundaries Over Passive AI](https://founderarcstoneos.substack.com/p/the-inverted-download-what-the-matrix)
 - **2026-12-08** — [Verification Remorse: Why a Green Checkmark Isn't the End of the Story](https://founderarcstoneos.substack.com/p/verification-remorse-why-a-green)
 - **2026-12-08** — [The Hidden Discipline Unifying AI Safety, Security, and Systems Engineering](https://founderarcstoneos.substack.com/p/the-hidden-discipline-unifying-ai)
 - **2026-12-07** — [Throttled, Gated, or Exposed: The Three Traps of Modern Automation](https://founderarcstoneos.substack.com/p/throttled-gated-or-exposed-the-three)
