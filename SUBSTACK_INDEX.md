@@ -1,13 +1,14 @@
 # Arcstone Research — Substack Index (`founderarcstoneos.substack.com`)
 
 > **Master Anchor:** `A-77-DELTA-SHIELD-LOCKED` · **Canonical Publication:** [founderarcstoneos.substack.com](https://founderarcstoneos.substack.com/) · **Profile Root:** [`README.md`](./README.md)  
-> **Coverage:** 149 Published Posts (February 16, 2026 – December 11, 2026) · **Scope:** Non-normative expository, architectural, and synthesis essays supporting the Arcstone Computational Spine (ACS). Links and dates are maintained alongside the canonical `posts.csv` export (138 prior rows; `type = newsletter`, `is_published = True`, plus December 2026 publications).
+> **Coverage:** 150 Published Posts (February 16, 2026 – December 11, 2026) · **Scope:** Non-normative expository, architectural, and synthesis essays supporting the Arcstone Computational Spine (ACS). Links and dates are maintained alongside the canonical `posts.csv` export (138 prior rows; `type = newsletter`, `is_published = True`, plus December 2026 publications).
 
 ---
 
 ## 🧭 Curated Reading Tracks
 
 ### Track 1: Start Here — Executive Overviews & Core Thesis
+- **2026-12-11** — [The Commitment–Correction Gap: A Unified Architecture for Bounded AI & Sovereign Substrate Governance](https://founderarcstoneos.substack.com/p/the-commitmentcorrection-gap-a-unified) *(Non-normative conceptual synthesis uniting five works across a vertical stack around the stylized timing heuristic C = [ve · (τd + τa + τh)] / B, examining exposure accumulation velocity ve, detection latency τd, authority latency τa, enforcement latency τh, and loss-absorption capacity B, five boundary design patterns, and bounded execution under uncertainty; conceptual heuristic only, not a formal proof, forecast, legal or financial advice, or guarantee)*
 - **2026-12-11** — [The Boundary Cycle: Why Recessions Are Epistemic Shocks and Depressions Are Authority Vacuums](https://founderarcstoneos.substack.com/p/the-boundary-cycle) *(Non-normative expository commentary extending the I–S–R boundary lens into macroeconomic business cycles and an illustrative reading of NBER contractions, distinguishing recessions as epistemic shocks and contested standing from authority vacuums, and examining potential AI cycle compression)*
 - **2026-12-10** — [Why Seeing the Drift Isn’t Enough: Boundaries, Leverage, and the Surplus Split](https://founderarcstoneos.substack.com/p/why-seeing-the-drift-isnt-enough) *(Essay 3 in the series — Non-normative expository essay examining I–S–R topology under cheap generation, shared-loss vs. split-surplus incentives, verifiable receipts and deterministic gates vs. institutional permission and bargaining power, and friction around authority to say no, cost of keeping score, and asymmetric clocks)*
 - **2026-12-10** — [Rebuilding the Company Around the Clock That Broke](https://founderarcstoneos.substack.com/p/rebuilding-the-company-around-the-clock-that-broke) *(Essay 2 in the series — Expository essay on redesigning contracts, benefits, and approval gates around a broken time proxy)*
@@ -73,9 +74,10 @@
 
 ---
 
-## 📚 Complete Chronological Archive (149 Published Posts)
+## 📚 Complete Chronological Archive (150 Published Posts)
 
-### December 2026 (11 Posts)
+### December 2026 (12 Posts)
+- **2026-12-11** — [The Commitment–Correction Gap: A Unified Architecture for Bounded AI & Sovereign Substrate Governance](https://founderarcstoneos.substack.com/p/the-commitmentcorrection-gap-a-unified)
 - **2026-12-11** — [The Boundary Cycle: Why Recessions Are Epistemic Shocks and Depressions Are Authority Vacuums](https://founderarcstoneos.substack.com/p/the-boundary-cycle)
 - **2026-12-10** — [Why Seeing the Drift Isn’t Enough: Boundaries, Leverage, and the Surplus Split](https://founderarcstoneos.substack.com/p/why-seeing-the-drift-isnt-enough)
 - **2026-12-10** — [Rebuilding the Company Around the Clock That Broke](https://founderarcstoneos.substack.com/p/rebuilding-the-company-around-the-clock-that-broke)
