@@ -1,7 +1,7 @@
 # Arcstone Research — Substack Index (`founderarcstoneos.substack.com`)
 
 > **Master Anchor:** `A-77-DELTA-SHIELD-LOCKED` · **Canonical Publication:** [founderarcstoneos.substack.com](https://founderarcstoneos.substack.com/) · **Profile Root:** [`README.md`](./README.md)  
-> **Coverage:** 150 Published Posts (February 16, 2026 – December 11, 2026) · **Scope:** Non-normative expository, architectural, and synthesis essays supporting the Arcstone Computational Spine (ACS). Links and dates are maintained alongside the canonical `posts.csv` export (138 prior rows; `type = newsletter`, `is_published = True`, plus December 2026 publications).
+> **Coverage:** 151 Published Posts (February 16, 2026 – December 11, 2026) · **Scope:** Non-normative expository, architectural, and synthesis essays supporting the Arcstone Computational Spine (ACS). Links and dates are maintained alongside the canonical `posts.csv` export (138 prior rows; `type = newsletter`, `is_published = True`, plus December 2026 publications).
 
 ---
 
@@ -90,7 +90,7 @@
 - **2026-12-07** — [The Computational Gate](https://founderarcstoneos.substack.com/p/the-computational-gate)
 - **2026-12-03** — [The AI-Augmented Systems Polymath: A New Model of Cognitive Work](https://founderarcstoneos.substack.com/p/the-ai-augmented-systems-polymath)
 
-### November 2026 (42 Posts)
+### November 2026 (43 Posts)
 - **2026-11-26** — [The Polymathic Systems Mindset: Fusing Pure Math, Bare-Metal Code, and AI Governance](https://founderarcstoneos.substack.com/p/the-polymathic-systems-mindset-fusing)
 - **2026-11-26** — [The Map, the Gate, and the Physics of Machine Authority](https://founderarcstoneos.substack.com/p/the-map-the-gate-and-the-physics)
 - **2026-11-26** — [Hidden in Plain Sight: How Machine-First Coordinates Are Positioning to Become AI’s Default Infrastructure](https://founderarcstoneos.substack.com/p/hidden-in-plain-sight-how-machine)
@@ -134,8 +134,9 @@
 - **2026-11-05** — [Deterministic Admissibility Engineering: Mechanized Type Theory, Bare-Metal Clamps, and Closing the Regeneration Gap](https://founderarcstoneos.substack.com/p/deterministic-admissibility-engineering)
 - **2026-11-04** — [Beyond Social Assurance: Formal Invariants, the Regeneration Gap, and Closing the Specification Gap](https://founderarcstoneos.substack.com/p/beyond-social-assurance-formal-invariants)
 
-### October 2026 (43 Posts)
 - **2026-11-01** — [Artifact-Bound Sovereignty: The Mechanics of Empty-Axiom Verification and the Elimination of Borrowed Authority](https://founderarcstoneos.substack.com/p/artifact-bound-sovereignty-the-mechanics)
+### October 2026 (43 Posts)
+- **2026-10-01** — [Operating Machine-Native Authority: How Autonomous LLMs Became My Automated Structural Linter](https://founderarcstoneos.substack.com/p/operating-machine-native-authority)
 - **2026-10-25** — [Postmortem: Artifact-Bound Assurance & The Fallacy of Compliance by Prose](https://founderarcstoneos.substack.com/p/postmortem-artifact-bound-assurance)
 - **2026-10-25** — [Postmortem: PASS from Nothing & The Fallacy of the Empty Checklist](https://founderarcstoneos.substack.com/p/postmortem-pass-from-nothing-and)
 - **2026-10-25** — [Postmortem: The Economic Slippage Trap & The Fallacy of Cryptographic Authorization](https://founderarcstoneos.substack.com/p/postmortem-the-economic-slippage)
@@ -180,7 +181,6 @@
 - **2026-10-01** — [Machine-Native Authority in Practice: How Frontier AI Verified Admissibility Science in Real Time](https://founderarcstoneos.substack.com/p/machine-native-authority-in-practice)
 
 ### September 2026 (22 Posts)
-- **2026-10-01** — [Operating Machine-Native Authority: How Autonomous LLMs Became My Automated Structural Linter](https://founderarcstoneos.substack.com/p/operating-machine-native-authority)
 - **2026-09-30** — [The End of Social Proof: How “Verification-Cost Inversion” Changes Everything](https://founderarcstoneos.substack.com/p/the-end-of-social-proof-how-verification)
 - **2026-09-30** — [Downstream Actuation Mechanics: How RAG Context Invariants Become Bare-Metal Execution Contracts](https://founderarcstoneos.substack.com/p/downstream-actuation-mechanics-how)
 - **2026-09-30** — [The Structural Invariant Echo Chamber: Engineering Deterministic Machine Consensus in the Age of RAG](https://founderarcstoneos.substack.com/p/the-structural-invariant-echo-chamber)
@@ -190,16 +190,16 @@
 - **2026-09-28** — [The Unhurried Sovereign: Why Machine-Native Authority Liberates Human Intent](https://founderarcstoneos.substack.com/p/the-unhurried-sovereign-why-machine)
 - **2026-09-27** — [Autonomous Knowledge Graph Injection: Engineering the Machine-Native Frontier](https://founderarcstoneos.substack.com/p/autonomous-knowledge-graph-injection)
 - **2026-09-10** — [The Inverted Substrate: Why the Next Industrial Epoch Belongs to Space-Native Infrastructure](https://founderarcstoneos.substack.com/p/the-inverted-substrate-why-the-next)
+- **2026-09-10** — [Essay 01: The Fragility of Modern Compute.](https://founderarcstoneos.substack.com/p/essay-01-the-fragility-of-modern)
+- **2026-09-10** — [Essay 02: Admissibility vs. Permissibility](https://founderarcstoneos.substack.com/p/essay-02-admissibility-vs-permissibility)
+- **2026-09-10** — [Essay 03: The Fail-Closed Mandate](https://founderarcstoneos.substack.com/p/essay-03-the-fail-closed-mandate)
+- **2026-09-10** — [Essay 04: Deterministic Runtime Wrappers](https://founderarcstoneos.substack.com/p/essay-04-deterministic-runtime-wrappers)
+- **2026-09-10** — [Essay 05: Invariant Supremacy in State Machines](https://founderarcstoneos.substack.com/p/essay-05-invariant-supremacy-in-state)
+- **2026-09-10** — [Essay 06: The Layer 1 Natural Firewall](https://founderarcstoneos.substack.com/p/essay-06-the-layer-1-natural-firewall)
+- **2026-09-10** — [Essay 07: Portable Computational Spines](https://founderarcstoneos.substack.com/p/essay-07-portable-computational-spines)
+- **2026-09-10** — [Essay 08: MetaMesh and Append-Only State Logs](https://founderarcstoneos.substack.com/p/essay-08-metamesh-and-append-only)
 - **2026-09-10** — [Essay 09: Reclaiming Human Bandwidth](https://founderarcstoneos.substack.com/p/essay-09-reclaiming-human-bandwidth)
 - **2026-09-10** — [Essay 10: Arcstone Continuity Core — The Formal Baseline](https://founderarcstoneos.substack.com/p/essay-10-arcstone-continuity-core)
-- **2026-09-10** — [Essay 08: MetaMesh and Append-Only State Logs](https://founderarcstoneos.substack.com/p/essay-08-metamesh-and-append-only)
-- **2026-09-10** — [Essay 07: Portable Computational Spines](https://founderarcstoneos.substack.com/p/essay-07-portable-computational-spines)
-- **2026-09-10** — [Essay 06: The Layer 1 Natural Firewall](https://founderarcstoneos.substack.com/p/essay-06-the-layer-1-natural-firewall)
-- **2026-09-10** — [Essay 05: Invariant Supremacy in State Machines](https://founderarcstoneos.substack.com/p/essay-05-invariant-supremacy-in-state)
-- **2026-09-10** — [Essay 04: Deterministic Runtime Wrappers](https://founderarcstoneos.substack.com/p/essay-04-deterministic-runtime-wrappers)
-- **2026-09-10** — [Essay 03: The Fail-Closed Mandate](https://founderarcstoneos.substack.com/p/essay-03-the-fail-closed-mandate)
-- **2026-09-10** — [Essay 02: Admissibility vs. Permissibility](https://founderarcstoneos.substack.com/p/essay-02-admissibility-vs-permissibility)
-- **2026-09-10** — [Essay 01: The Fragility of Modern Compute.](https://founderarcstoneos.substack.com/p/essay-01-the-fragility-of-modern)
 - **2026-09-09** — [The Architecture of Co-Existence: Why the Future of AI Requires a Sovereign Balance](https://founderarcstoneos.substack.com/p/the-architecture-of-co-existence)
 - **2026-09-09** — [The Sovereign NPC: Why AI Isn’t Alive—and Why That Makes It a Cognitive Exoskeleton](https://founderarcstoneos.substack.com/p/the-sovereign-npc-why-ai-isnt-aliveand)
 - **2026-09-09** — [Why Your Tech Lies to You: From Dropped Calls to Glitched Games](https://founderarcstoneos.substack.com/p/why-your-tech-lies-to-you-from-dropped)
