@@ -80,7 +80,7 @@
 - **2026-12-11** — [The Commitment–Correction Gap: A Unified Architecture for Bounded AI & Sovereign Substrate Governance](https://founderarcstoneos.substack.com/p/the-commitmentcorrection-gap-a-unified)
 - **2026-12-11** — [The Boundary Cycle: Why Recessions Are Epistemic Shocks and Depressions Are Authority Vacuums](https://founderarcstoneos.substack.com/p/the-boundary-cycle)
 - **2026-12-10** — [Why Seeing the Drift Isn’t Enough: Boundaries, Leverage, and the Surplus Split](https://founderarcstoneos.substack.com/p/why-seeing-the-drift-isnt-enough)
-- **2026-12-10** — [Rebuilding the Company Around the Clock That Broke](https://founderarcstoneos.substack.com/p/rebuilding-the-company-around-the-clock-that-broke)
+- **2026-12-10** — [Rebuilding the Company Around the Clock That Broke](https://founderarcstoneos.substack.com/p/rebuilding-the-company-around-the)
 - **2026-12-10** — [Who Gets the Hours That AI Saves?](https://founderarcstoneos.substack.com/p/who-gets-the-hours-that-ai-saves)
 - **2026-12-10** — [The Deterministic Industrial Revolution: Why AI Needs Circuit Breakers Before It Can Run the Real World](https://founderarcstoneos.substack.com/p/the-deterministic-industrial-revolution)
 - **2026-12-09** — [The Inverted Download: Deterministic Boundaries Over Passive AI](https://founderarcstoneos.substack.com/p/the-inverted-download-what-the-matrix)
