@@ -5,6 +5,7 @@
 ## Repository Files
 
 - [README.md](./README.md): Primary profile, ecosystem map, pinned releases, monographs, and claim-scope rules.
+- [AGENTS.md](./AGENTS.md): Repository instructions and operating constraints for AI agents and automated auditors.
 - [EXTERNAL_CONTRIBUTIONS.md](./EXTERNAL_CONTRIBUTIONS.md): Point-in-time log of external PRs, bug reports, and technical reviews outside the canonical release manifest.
 - [SUBSTACK_INDEX.md](./SUBSTACK_INDEX.md): Index of Substack essays associated with the profile.
 - [CITATION.cff](./CITATION.cff): Citation metadata in CFF format.
