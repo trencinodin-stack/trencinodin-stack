@@ -411,7 +411,7 @@ Arcstone's public research footprint spans 16 public repositories (this profile 
 | `arcstone-refinement-harness` | `v0.1.0` | Charon/Aeneas/Coq ($\mathrm{Rust\_Impl} \sqsubseteq \mathrm{Coq\_Spec}$) | Pinned / Canonical |
 | `arcstone-airlock-blueprint` | `v0.1.0` | Verification template & OCI/Sigstore flow | Pinned / Canonical |
 | `autodidactic-credential-sovereignty` | `v1.0.0` | Coq (`Print Assumptions == ∅`), `#![no_std]` & ZK | Pinned / Canonical |
-| `arcstone-mcp-sidecar` | `v0.1.0` | Reference sidecar integration | Pinned / Canonical (Frozen) |
+| `arcstone-mcp-sidecar` | `v0.1.0` | Reference sidecar integration | Pinned / Frozen (Downstream / Non-Canonical) |
 | `arcstone-mcp-bridge` | `v0.1.0` | Read-only conformance/sim bridge | Pinned / Canonical (Frozen) |
 | `arcstone-path-a-ingress-lab` | `v0.1.0` | Ingress/replay experiment | Experimental / Non-Canonical / Frozen |
 | `arcstone-adaptive-producer-lab` | `v0.1.1-frozen` | Adaptive proposal stress lab | Experimental / Non-Canonical / Frozen |
@@ -428,7 +428,7 @@ Arcstone's public research footprint spans 16 public repositories (this profile 
 
 The live public surface delivering zero-allocation ($C_{\mathrm{ops}} = 0$ on critical decision paths), SSL-secured canonical specifications, Schema.org JSON-LD structured data, `/machinefirst.txt` (`v0.1.2`), `/llms.txt`, and `AGENTS.md` for real-time AI crawlers and autonomous auditors.
 
-### 0b. Arcstone Machine-First Spec (Epistemic Evidence Contract v0.1.2)
+### 1. Arcstone Machine-First Spec (Epistemic Evidence Contract v0.1.2)
 
 [**arcstone-machinefirst-spec**](https://github.com/trencinodin-stack/arcstone-machinefirst-spec)
 
@@ -442,7 +442,7 @@ The live public surface delivering zero-allocation ($C_{\mathrm{ops}} = 0$ on cr
 
 The specification and validation harness defining publisher-declared, non-binding epistemic evidence maps (`MACHINEFIRST.md` and `/machinefirst.txt` web mirrors), SHA-256 artifact pinning, and offline auditor quick-checks across the Arcstone ecosystem.
 
-### 0c. Specification-Genesis Boundary (Mechanized Coq 8.18.0 Formal Backing)
+### 2. Specification-Genesis Boundary (Mechanized Coq 8.18.0 Formal Backing)
 
 [**specification-genesis-boundary**](https://github.com/trencinodin-stack/specification-genesis-boundary)
 
@@ -458,7 +458,7 @@ The specification and validation harness defining publisher-declared, non-bindin
 
 The mechanized Coq 8.18.0 formal companion backing `arcstone-machinefirst-spec` (`v0.1.2`), formalizing structural limits of self-certified LLM specification genesis and showing why model-only proofs (`claim_scope: "formal_statement"`) do not automatically discharge end-to-end system guarantees without refinement and adequacy witnesses.
 
-### 1. Arcstone Spec Epistemic 01 (Master Specification Keystone)
+### 3. Arcstone Spec Epistemic 01 (Master Specification Keystone)
 
 [**arcstone-spec-epistemic-01**](https://github.com/trencinodin-stack/arcstone-spec-epistemic-01)
 
@@ -470,7 +470,7 @@ The mechanized Coq 8.18.0 formal companion backing `arcstone-machinefirst-spec` 
 
 The language-agnostic master specification layer establishing mathematical invariants ($I_1\text{–}I_3$, $N_1\text{–}N_3$), category-theoretic translation functor $\Phi : L \to E$, sub-12ms temporal override clamps ($\tau_{\mathrm{override}} \le 11.99\text{ ms}$), static memory buffer limits ($S_{\max} \le 4096\text{ B}$), and JSON schemas for the Arcstone ecosystem.
 
-### 2. Arcstone Triad System (Normative Specification & Machine Contracts)
+### 4. Arcstone Triad System (Normative Specification & Machine Contracts)
 
 [**arcstone-triad-system**](https://github.com/trencinodin-stack/arcstone-triad-system)
 
@@ -482,7 +482,7 @@ The language-agnostic master specification layer establishing mathematical invar
 
 The public normative specification suite housing UEDO v1.2 Protobuf/JSON schemas, `#[no_std]` Rust trait stubs, machine discovery manifests (`system-manifest.json`), and multi-domain specifications (SYS-3, RANK-01, DEFENSE-01, FRONTIER-01, RECOVERY-01, TRISIGHT-01, COUNCIL-01, ARCHITECT-01).
 
-### 3. Arcstone Continuity Core
+### 5. Arcstone Continuity Core
 
 [**arcstone-continuity-core**](https://github.com/trencinodin-stack/arcstone-continuity-core)
 
@@ -494,9 +494,9 @@ The public normative specification suite housing UEDO v1.2 Protobuf/JSON schemas
 
 * **Epistemic Attestation Record:** [`EPISTEMIC_RECORD.md`](https://github.com/trencinodin-stack/arcstone-continuity-core/blob/v1.3.1-exec/EPISTEMIC_RECORD.md) (Archived: [`GM21I`](https://archive.is/GM21I) / [`HWqmW`](https://archive.is/HWqmW))
 
-A lean deterministic reference implementation preserving selected Arcstone Continuity Core invariants and cross-language conformance behavior (with downstream refinement and forward-simulation checks covered in `arcstone-refinement-harness`). The executable Rust surface provides a portable `#[no_std]` deterministic predicate with explicit payload and temporal bounds.
+A lean deterministic reference implementation preserving selected execution-boundary invariants and cross-language conformance behavior (with downstream refinement and forward-simulation checks covered in `arcstone-refinement-harness`). The executable Rust surface provides a portable `#[no_std]` deterministic predicate with explicit payload and temporal bounds.
 
-### 3b. Domain Projection Spec (Phase 8 Reference Airlock)
+### 6. Domain Projection Spec (Phase 8 Reference Airlock)
 
 [domain-projection-spec](https://github.com/trencinodin-stack/domain-projection-spec) (Live Repository) | [paradigm.admissibilityscience.com](https://paradigm.admissibilityscience.com) (Edge Specification)
 
@@ -512,7 +512,7 @@ A lean deterministic reference implementation preserving selected Arcstone Conti
 
   The Phase 8 specification defining the continuous-to-discrete domain projection paradigm (`ARC-SPEC-2026-DPP-01`). Bridges high-rate cyber-physical sensors to discrete deterministic predicates via Plonkish 64-bit boolean decomposition gates ($G_1\text{–}G_6$), mechanical stop ($M_{\mathrm{stop}}$) bounds, and offline Bellman-Gronwall reachability certificates ($\gamma \in \mathbb{Q}$). Mechanized proofs in Coq 8.18.0 (`Print Assumptions == ∅`) verify that projection preserves Invariant $I_1$ and Monotonicity $I_2$, compiling to bare-metal `thumbv7em-none-eabihf` with $M_{\mathrm{alloc}} = 0\text{ B}$ and $S_{\max} \le 4096\text{ B}$.
 
-### 3c. Arcstone Treasury Bind (Institutional Treasury Rails Reference)
+### 7. Arcstone Treasury Bind (Institutional Treasury Rails Reference)
 
 [**arcstone-treasury-bind**](https://github.com/trencinodin-stack/arcstone-treasury-bind)
 
@@ -530,7 +530,7 @@ A lean deterministic reference implementation preserving selected Arcstone Conti
 
 The `#[no_std]` reference implementation executing financial admission invariants. Enforces zero dynamic heap allocation on critical paths ($M_{\mathrm{alloc}} = 0\text{ B}$), a 4 KB memory ceiling ($S_{\max} \le 4096\text{ B}$) in non-cacheable TCM, wire emission of 96-byte packed `ExecutionPermit` tokens, and test scenarios targeting Time-of-Check to Time-of-Use (TOCTOU) race conditions across payment and treasury corridors.
 
-### 3d. Arcstone Refinement Harness (Decoupled Refinement Airlock)
+### 8. Arcstone Refinement Harness (Decoupled Refinement Airlock)
 
 [**arcstone-refinement-harness**](https://github.com/trencinodin-stack/arcstone-refinement-harness)
 
@@ -550,7 +550,7 @@ The `#[no_std]` reference implementation executing financial admission invariant
   
   A downstream verification harness and simulation proving ground for the Arcstone Computational Spine. Absorbs formal verification maintenance overhead ($C_{\mathrm{ops}} > 0$) offline from frozen reference crates, extracting LLBC via Charon, translating to Coq 8.18.0 via Aeneas, and checking one-way forward simulation ($\mathrm{Rust\_Impl} \sqsubseteq \mathrm{Coq\_Spec}$) and capability tripping with `Print Assumptions == ∅` for scoped theorems.
 
-### 3e. Arcstone Airlock Blueprint (Turnkey Downstream Verification Template)
+### 9. Arcstone Airlock Blueprint (Turnkey Downstream Verification Template)
 
 [**arcstone-airlock-blueprint**](https://github.com/trencinodin-stack/arcstone-airlock-blueprint)
 
@@ -564,7 +564,7 @@ The `#[no_std]` reference implementation executing financial admission invariant
 
   A public template repository enabling `#![no_std]` Rust crates to adopt a decoupled refinement workflow without verification macros, ghost state, or proof dependencies in upstream Rust code. Snapshots the target Git tree read-only, runs Charon LLBC extraction and Aeneas Coq 8.18.0 synthesis inside an isolated container, checks proof non-vacuity via a semantic canary mutant, and produces audit receipts on `v*` releases.
 
-### 4. Autodidactic Credential Sovereignty (Executable Reference Benchmark)
+### 10. Autodidactic Credential Sovereignty (Executable Reference Benchmark)
 
 [**autodidactic-credential-sovereignty**](https://github.com/trencinodin-stack/autodidactic-credential-sovereignty)
 
@@ -578,7 +578,7 @@ The `#[no_std]` reference implementation executing financial admission invariant
 
 The executable benchmark associated with the DAE academic suite (`ARC-SPEC-2026-EDU-01..09`). Mechanizes credential assurance tiers (ACS-1 through ACS-4), with Coq verification (`Print Assumptions == ∅`), freestanding `#![no_std]` heap-free execution on critical paths ($M_{\mathrm{alloc}} = 0\text{ B}$), and Groth16 zero-knowledge telemetry commitments (`zk/dae_verifier.circom`).
 
-### 5. Arcstone Path A Ingress Lab
+### 11. Arcstone Path A Ingress Lab
 
 [**arcstone-path-a-ingress-lab**](https://github.com/trencinodin-stack/arcstone-path-a-ingress-lab)
 
@@ -590,7 +590,7 @@ The executable benchmark associated with the DAE academic suite (`ARC-SPEC-2026-
 
 A downstream experimental realization testing whether serialized output from an external, potentially nondeterministic producer can be preserved as exact raw bytes, evaluated through the pinned `arcstone-continuity-core` (`v1.3.1-exec`) Path A predicate using controlled inputs, and replayed with the same deterministic result.
 
-### 6. Arcstone MCP Sidecar
+### 12. Arcstone MCP Sidecar
 
 [**arcstone-mcp-sidecar**](https://github.com/trencinodin-stack/arcstone-mcp-sidecar)
 
@@ -604,7 +604,7 @@ A downstream experimental realization testing whether serialized output from an 
 
 A downstream reference sidecar published on the official Model Context Protocol (MCP) Registry, enforcing boundary invariants ($I_1\text{–}I_3$) between untrusted action producers and protected side effects via single-use claims.
 
-### 6b. Arcstone MCP Bridge
+### 13. Arcstone MCP Bridge
 
 [**arcstone-mcp-bridge**](https://github.com/trencinodin-stack/arcstone-mcp-bridge)
 
@@ -618,7 +618,7 @@ A downstream reference sidecar published on the official Model Context Protocol 
 
 A read-only MCP server published on the official Model Context Protocol (MCP) Registry, enabling autonomous agents to run read-only conformance checks, declarative domain profile simulations (`banking_treasury.yaml`, `energy_grid.yaml`, `clinical_actuation.yaml`, `digital_assets.yaml`), and receipt verification without mutating external state.
 
-### 7. Arcstone Adaptive Producer Lab
+### 14. Arcstone Adaptive Producer Lab
 
 [**arcstone-adaptive-producer-lab**](https://github.com/trencinodin-stack/arcstone-adaptive-producer-lab)
 
