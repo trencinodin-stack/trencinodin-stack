@@ -1,7 +1,7 @@
-# Arcstone Research — Substack Index (`founderarcstoneos.substack.com`)
+﻿# Arcstone Research — Substack Index (`founderarcstoneos.substack.com`)
 
 > **Master Anchor:** `A-77-DELTA-SHIELD-LOCKED` · **Canonical Publication:** [founderarcstoneos.substack.com](https://founderarcstoneos.substack.com/) · **Profile Root:** [`README.md`](./README.md)  
-> **Coverage:** 151 Published Posts (February 16, 2026 – December 11, 2026) · **Scope:** Non-normative expository, architectural, and synthesis essays supporting the Arcstone Computational Spine (ACS). Links and dates are maintained alongside the canonical `posts.csv` export (138 prior rows; `type = newsletter`, `is_published = True`, plus December 2026 publications).
+> **Coverage:** 153 Published Posts (February 15, 2026 – December 11, 2026) · **Scope:** Non-normative expository, architectural, and synthesis essays supporting the Arcstone Computational Spine (ACS). Links and dates are maintained alongside the canonical `posts.csv` export (138 prior rows; `type = newsletter`, `is_published = True`, plus December 2026 publications).
 
 ---
 
@@ -9,11 +9,11 @@
 
 ### Track 1: Start Here — Executive Overviews & Core Thesis
 - **2026-12-11** — [The Commitment–Correction Gap: A Unified Architecture for Bounded AI & Sovereign Substrate Governance](https://founderarcstoneos.substack.com/p/the-commitmentcorrection-gap-a-unified) *(Non-normative conceptual synthesis uniting five works across a vertical stack around the stylized timing heuristic C = [ve · (τd + τa + τh)] / B, examining exposure accumulation velocity ve, detection latency τd, authority latency τa, enforcement latency τh, and loss-absorption capacity B, five boundary design patterns, and bounded execution under uncertainty; conceptual heuristic only, not a formal proof, forecast, legal or financial advice, or guarantee)*
-- **2026-12-11** — [The Boundary Cycle: Why Recessions Are Epistemic Shocks and Depressions Are Authority Vacuums](https://founderarcstoneos.substack.com/p/the-boundary-cycle-why-recessions) *(Non-normative expository commentary extending the I–S–R boundary lens into macroeconomic business cycles and an illustrative reading of NBER contractions, distinguishing recessions as epistemic shocks and contested standing from authority vacuums, and examining potential AI cycle compression)*
+- **2026-12-10** — [The Boundary Cycle: Why Recessions Are Epistemic Shocks and Depressions Are Authority Vacuums](https://founderarcstoneos.substack.com/p/the-boundary-cycle-why-recessions) *(Non-normative expository commentary extending the I–S–R boundary lens into macroeconomic business cycles and an illustrative reading of NBER contractions, distinguishing recessions as epistemic shocks and contested standing from authority vacuums, and examining potential AI cycle compression)*
 - **2026-12-10** — [Why Seeing the Drift Isn’t Enough: Boundaries, Leverage, and the Surplus Split](https://founderarcstoneos.substack.com/p/why-seeing-the-drift-isnt-enough) *(Essay 3 in the series — Non-normative expository essay examining I–S–R topology under cheap generation, shared-loss vs. split-surplus incentives, verifiable receipts and deterministic gates vs. institutional permission and bargaining power, and friction around authority to say no, cost of keeping score, and asymmetric clocks)*
 - **2026-12-10** — [Rebuilding the Company Around the Clock That Broke](https://founderarcstoneos.substack.com/p/rebuilding-the-company-around-the) *(Essay 2 in the series — Expository essay on redesigning contracts, benefits, and approval gates around a broken time proxy)*
 - **2026-12-10** — [Who Gets the Hours That AI Saves?](https://founderarcstoneos.substack.com/p/who-gets-the-hours-that-ai-saves) *(Essay 1 in the series — Personal commentary and early thinking on how cheaper routine drafting and analysis affect hourly, salaried, full-time, part-time, and physical/shift roles, why saved hours often get absorbed rather than becoming a shorter week, value outside a timesheet, and human judgment and accountability)*
-- **2026-12-10** — [The Deterministic Industrial Revolution: Why AI Needs Circuit Breakers Before It Can Run the Real World](https://founderarcstoneos.substack.com/p/the-deterministic-industrial-revolution) *(Non-normative commentary and conceptual framing on the two-step industrial rhythm—Wave 1 capability/drafting vs. Wave 2 Deterministic Admissibility—before high-consequence real-world execution, contrasting implementation conformance I ⊑ S with human semantic adequacy S ≈ R under boundary invariant D(a) = DENY ⇒ Δ_external(a) = 0, and examining Verification-Cost Inversion (VCI); formal checks and resource bounds M_alloc = 0 B, S_max ≤ 4096 B, τ_override ≤ 11.99 ms, C_ops = 0 apply strictly to pinned Path A reference artifacts and refinement harnesses via Coq 8.18.0, Charon, and Aeneas, and not as a formal proof, legal advice, runtime certification, or universal guarantee)*
+- **2026-12-09** — [The Deterministic Industrial Revolution: Why AI Needs Circuit Breakers Before It Can Run the Real World](https://founderarcstoneos.substack.com/p/the-deterministic-industrial-revolution) *(Non-normative commentary and conceptual framing on the two-step industrial rhythm—Wave 1 capability/drafting vs. Wave 2 Deterministic Admissibility—before high-consequence real-world execution, contrasting implementation conformance I ⊑ S with human semantic adequacy S ≈ R under boundary invariant D(a) = DENY ⇒ Δ_external(a) = 0, and examining Verification-Cost Inversion (VCI); formal checks and resource bounds M_alloc = 0 B, S_max ≤ 4096 B, τ_override ≤ 11.99 ms, C_ops = 0 apply strictly to pinned Path A reference artifacts and refinement harnesses via Coq 8.18.0, Charon, and Aeneas, and not as a formal proof, legal advice, runtime certification, or universal guarantee)*
 - **2026-12-09** — [The Inverted Download: Deterministic Boundaries Over Passive AI](https://founderarcstoneos.substack.com/p/the-inverted-download-what-the-matrix) *(Non-normative commentary and conceptual framing on inverting The Matrix's passive skill-download metaphor into a three-step workflow—Human Intent S ≈ R, AI Synthesis, and Deterministic Checks I ⊑ S—where humans act as Invariant Architects and hold operational accountability while deterministic gates enforce invariants such as D(a) = DENY ⇒ Δ_external(a) = 0; formal checks and resource bounds apply strictly to pinned Path A reference artifacts, and not a formal proof, legal advice, runtime certification, or canonical conformance claim)*
 - **2026-12-08** — [Verification Remorse: Why a Green Checkmark Isn't the End of the Story](https://founderarcstoneos.substack.com/p/verification-remorse-why-a-green) *(Non-normative expository commentary on why passing a test, type check, or formal proof does not automatically settle real-world intent or live execution state, examining four layers—implementation vs. specification, human intent, provenance/drift, and live execution state—and why machine speed makes the gap easier to overlook; not a formal specification, mathematical or runtime proof, or conformance/certification claim, and makes no guaranteed outcome claims)*
 - **2026-12-08** — [The Hidden Discipline Unifying AI Safety, Security, and Systems Engineering](https://founderarcstoneos.substack.com/p/the-hidden-discipline-unifying-ai) *(Non-normative expository commentary on how Database, Security, Platform, and AI engineering converge around a pre-commit execution boundary (`Proposer → Gate → Commit`), why local fixes like rate caps or isolated approval queues often leave the underlying boundary unnamed, and how teams can test a narrow boundary on a single workflow without over-engineering; not a formal proof, specification, or guarantee)*
@@ -29,7 +29,7 @@
 - **2026-11-24** — [The Map and the Gates: Why Specifications and Execution Boundaries Are AI’s Real Moat](https://founderarcstoneos.substack.com/p/the-map-and-the-gates-why-specifications) *(Why durable trust shifts from abundant generated code toward verifiable specs and deterministic gates)*
 - **2026-11-20** — [The Universal Plug for Human Understanding](https://founderarcstoneos.substack.com/p/the-universal-plug-for-human-understanding) *(Why structuring complex ideas for machines first makes them easier for humans to grasp)*
 - **2026-05-04** — [We Solved Optimization. We Never Solved Permission.](https://founderarcstoneos.substack.com/p/we-solved-optimization-we-never-solved) *(The foundational framing behind authorization-first AI architecture)*
-- **2026-02-16** — [An Orientation for Readers: Scope, Method, and Restraints](https://founderarcstoneos.substack.com/p/an-orientation-for-readers-scope) *(Original scope and epistemic orientation for the publication)*
+- **2026-02-15** — [An Orientation for Readers: Scope, Method, and Restraints](https://founderarcstoneos.substack.com/p/an-orientation-for-readers-scope) *(Original scope and epistemic orientation for the publication)*
 
 ### Track 2: The Specification-Genesis Boundary & Epistemic Hygiene
 - **2026-11-26** — [The Summit of Fifteen](https://founderarcstoneos.substack.com/p/the-summit-of-fifteen) *(Interpretive synthesis of the Arcstone Computational Spine and Specification-Genesis Boundary: separating deductive refinement `(I ⊑ S)` from human semantic adequacy `(S ≈ R)`, fail-closed `#![no_std]` Rust execution gates `D(a) = DENY ⇒ Δ_external(a) = 0` with `M_alloc = 0, S_max ≤ 4096 B, τ_override ≤ 11.99 ms`, and offline Verification-Cost Inversion `C_ops = 0` · `ARC-ESSAY-2026-134`)*
@@ -76,20 +76,22 @@
 
 ## 📚 Complete Chronological Archive (150 Published Posts)
 
-### December 2026 (12 Posts)
+### December 2026 (15 Posts)
 - **2026-12-11** — [The Commitment–Correction Gap: A Unified Architecture for Bounded AI & Sovereign Substrate Governance](https://founderarcstoneos.substack.com/p/the-commitmentcorrection-gap-a-unified)
-- **2026-12-11** — [The Boundary Cycle: Why Recessions Are Epistemic Shocks and Depressions Are Authority Vacuums](https://founderarcstoneos.substack.com/p/the-boundary-cycle-why-recessions)
+- **2026-12-11** — [The AI Compression: When Compliance Outruns Reality](https://founderarcstoneos.substack.com/p/the-ai-compression-when-compliance)
+- **2026-12-10** — [The Boundary Cycle: Why Recessions Are Epistemic Shocks and Depressions Are Authority Vacuums](https://founderarcstoneos.substack.com/p/the-boundary-cycle-why-recessions)
 - **2026-12-10** — [Why Seeing the Drift Isn’t Enough: Boundaries, Leverage, and the Surplus Split](https://founderarcstoneos.substack.com/p/why-seeing-the-drift-isnt-enough)
 - **2026-12-10** — [Rebuilding the Company Around the Clock That Broke](https://founderarcstoneos.substack.com/p/rebuilding-the-company-around-the)
 - **2026-12-10** — [Who Gets the Hours That AI Saves?](https://founderarcstoneos.substack.com/p/who-gets-the-hours-that-ai-saves)
-- **2026-12-10** — [The Deterministic Industrial Revolution: Why AI Needs Circuit Breakers Before It Can Run the Real World](https://founderarcstoneos.substack.com/p/the-deterministic-industrial-revolution)
-- **2026-12-09** — [The Inverted Download: Deterministic Boundaries Over Passive AI](https://founderarcstoneos.substack.com/p/the-inverted-download-what-the-matrix)
+- **2026-12-09** — [The Deterministic Industrial Revolution: Why AI Needs Circuit Breakers Before It Can Run the Real World](https://founderarcstoneos.substack.com/p/the-deterministic-industrial-revolution)
+- **2026-12-09** — [The Inverted Download: What The Matrix Got Backward About Human-Machine Intelligence](https://founderarcstoneos.substack.com/p/the-inverted-download-what-the-matrix)
 - **2026-12-08** — [Verification Remorse: Why a Green Checkmark Isn't the End of the Story](https://founderarcstoneos.substack.com/p/verification-remorse-why-a-green)
 - **2026-12-08** — [The Hidden Discipline Unifying AI Safety, Security, and Systems Engineering](https://founderarcstoneos.substack.com/p/the-hidden-discipline-unifying-ai)
 - **2026-12-07** — [Throttled, Gated, or Exposed: The Three Traps of Modern Automation](https://founderarcstoneos.substack.com/p/throttled-gated-or-exposed-the-three)
+- **2026-12-07** — [Why Legacy Security Can’t Survive AI Speed](https://founderarcstoneos.substack.com/p/why-legacy-security-cant-survive)
+- **2026-12-07** — [The Cyber Mechanics Body Shop](https://founderarcstoneos.substack.com/p/the-cyber-mechanics-body-shop)
 - **2026-12-07** — [The Computational Gate](https://founderarcstoneos.substack.com/p/the-computational-gate)
 - **2026-12-03** — [The AI-Augmented Systems Polymath: A New Model of Cognitive Work](https://founderarcstoneos.substack.com/p/the-ai-augmented-systems-polymath)
-
 ### November 2026 (43 Posts)
 - **2026-11-26** — [The Polymathic Systems Mindset: Fusing Pure Math, Bare-Metal Code, and AI Governance](https://founderarcstoneos.substack.com/p/the-polymathic-systems-mindset-fusing)
 - **2026-11-26** — [The Map, the Gate, and the Physics of Machine Authority](https://founderarcstoneos.substack.com/p/the-map-the-gate-and-the-physics)
@@ -115,7 +117,7 @@
 - **2026-11-16** — [The Oversight Illusion: Why Identity Credentials and Approval Queues Fail at Machine Velocity](https://founderarcstoneos.substack.com/p/the-oversight-illusion-why-identity)
 - **2026-11-16** — [Beyond Structural Coverage: Why MC/DC Alone Does Not Establish Learned-Control Safety](https://founderarcstoneos.substack.com/p/beyond-structural-coverage-why-mcdc)
 - **2026-11-16** — [The CAP Theorem Blind Spot: Why Distributed Consensus Cannot Certify Autonomous State](https://founderarcstoneos.substack.com/p/the-cap-theorem-blind-spot-why-distributed)
-- **2026-11-16** — [The Paradox of Cosmic Scaling: Structural Precedence of the Computational Admissibility Hierarchy over the Kardashev Metric](https://founderarcstoneos.substack.com/p/the-paradox-of-cosmic-scaling-structural)
+- **2026-11-15** — [The Paradox of Cosmic Scaling: Structural Precedence of the Computational Admissibility Hierarchy over the Kardashev Metric](https://founderarcstoneos.substack.com/p/the-paradox-of-cosmic-scaling-structural)
 - **2026-11-13** — [Autonomous AI at the Execution Boundary: Controls, Coverage Gaps, and Underwriting Questions](https://founderarcstoneos.substack.com/p/autonomous-ai-at-the-execution-boundary)
 - **2026-11-13** — [The Decoupled Refinement Airlock: Packaging Zero-Drag Formal Verification for Bare-Metal Rust](https://founderarcstoneos.substack.com/p/the-decoupled-refinement-airlock-151)
 - **2026-11-12** — [The Decoupled Refinement Airlock: How Downstream Forward Simulation Proves Bare-Metal Rust Without Touching the Frozen Kernel](https://founderarcstoneos.substack.com/p/the-decoupled-refinement-airlock)
@@ -135,8 +137,7 @@
 - **2026-11-04** — [Beyond Social Assurance: Formal Invariants, the Regeneration Gap, and Closing the Specification Gap](https://founderarcstoneos.substack.com/p/beyond-social-assurance-formal-invariants)
 
 - **2026-11-01** — [Artifact-Bound Sovereignty: The Mechanics of Empty-Axiom Verification and the Elimination of Borrowed Authority](https://founderarcstoneos.substack.com/p/artifact-bound-sovereignty-the-mechanics)
-### October 2026 (43 Posts)
-- **2026-10-01** — [Operating Machine-Native Authority: How Autonomous LLMs Became My Automated Structural Linter](https://founderarcstoneos.substack.com/p/operating-machine-native-authority)
+### October 2026 (42 Posts)
 - **2026-10-25** — [Postmortem: Artifact-Bound Assurance & The Fallacy of Compliance by Prose](https://founderarcstoneos.substack.com/p/postmortem-artifact-bound-assurance)
 - **2026-10-25** — [Postmortem: PASS from Nothing & The Fallacy of the Empty Checklist](https://founderarcstoneos.substack.com/p/postmortem-pass-from-nothing-and)
 - **2026-10-25** — [Postmortem: The Economic Slippage Trap & The Fallacy of Cryptographic Authorization](https://founderarcstoneos.substack.com/p/postmortem-the-economic-slippage)
@@ -173,14 +174,15 @@
 - **2026-10-16** — [Sealing the Root of Trust: Cryptographically Anchoring a Published Monograph into Machine Ingestion Nodes](https://founderarcstoneos.substack.com/p/sealing-the-root-of-trust-cryptographically)
 - **2026-10-14** — [Beyond Literature: Converting Monographs into Live Machine-Native Substrates](https://founderarcstoneos.substack.com/p/beyond-literature-converting-monographs)
 - **2026-10-14** — [From Layer 0 Monograph to Zero-Shot LLM Convergence in 15 Minutes](https://founderarcstoneos.substack.com/p/from-layer-0-monograph-to-zero-shot)
-- **2026-10-12** — [INFORMATION PHYSICS: A Technical Specification of Machine Ingestion, Admissibility Boundaries, and Deterministic Authority](https://founderarcstoneos.substack.com/p/information-physics-a-technical-specification)
+- **2026-10-11** — [INFORMATION PHYSICS: A Technical Specification of Machine Ingestion, Admissibility Boundaries, and Deterministic Authority](https://founderarcstoneos.substack.com/p/information-physics-a-technical-specification)
 - **2026-10-10** — [Machine-Native Authority: Distilling System Invariants into Portable Operational Keys](https://founderarcstoneos.substack.com/p/machine-native-authority-distilling)
-- **2026-10-08** — [The 99.9% Blindspot: Why Modern Web Documentation Fails Autonomous AI Agents](https://founderarcstoneos.substack.com/p/the-999-blindspot-why-modern-web)
-- **2026-10-07** — [The Invisible Gatekeeper: How Admissibility Science Unlocked Zero-Footprint Executive Strategy](https://founderarcstoneos.substack.com/p/the-invisible-gatekeeper-how-admissibility)
+- **2026-10-07** — [The 99.9% Blindspot: Why Modern Web Documentation Fails Autonomous AI Agents](https://founderarcstoneos.substack.com/p/the-999-blindspot-why-modern-web)
+- **2026-10-06** — [The Invisible Gatekeeper: How Admissibility Science Unlocked Zero-Footprint Executive Strategy](https://founderarcstoneos.substack.com/p/the-invisible-gatekeeper-how-admissibility)
 - **2026-10-01** — [The Six-Model Consensus: How the Global AI Layer Verified Admissibility Science in Real Time](https://founderarcstoneos.substack.com/p/the-six-model-consensus-how-the-global)
 - **2026-10-01** — [Machine-Native Authority in Practice: How Frontier AI Verified Admissibility Science in Real Time](https://founderarcstoneos.substack.com/p/machine-native-authority-in-practice)
 
-### September 2026 (22 Posts)
+### September 2026 (23 Posts)
+- **2026-09-30** — [Operating Machine-Native Authority: How Autonomous LLMs Became My Automated Structural Linter](https://founderarcstoneos.substack.com/p/operating-machine-native-authority)
 - **2026-09-30** — [The End of Social Proof: How “Verification-Cost Inversion” Changes Everything](https://founderarcstoneos.substack.com/p/the-end-of-social-proof-how-verification)
 - **2026-09-30** — [Downstream Actuation Mechanics: How RAG Context Invariants Become Bare-Metal Execution Contracts](https://founderarcstoneos.substack.com/p/downstream-actuation-mechanics-how)
 - **2026-09-30** — [The Structural Invariant Echo Chamber: Engineering Deterministic Machine Consensus in the Age of RAG](https://founderarcstoneos.substack.com/p/the-structural-invariant-echo-chamber)
@@ -204,7 +206,7 @@
 - **2026-09-09** — [The Sovereign NPC: Why AI Isn’t Alive—and Why That Makes It a Cognitive Exoskeleton](https://founderarcstoneos.substack.com/p/the-sovereign-npc-why-ai-isnt-aliveand)
 - **2026-09-09** — [Why Your Tech Lies to You: From Dropped Calls to Glitched Games](https://founderarcstoneos.substack.com/p/why-your-tech-lies-to-you-from-dropped)
 
-### February – August 2026 (31 Posts)
+### February – June 2026 (30 Posts)
 - **2026-06-15** — [The Curious Benefit Most](https://founderarcstoneos.substack.com/p/the-curious-benefit-most)
 - **2026-06-12** — [The Real AI Revolution May Be Exploration](https://founderarcstoneos.substack.com/p/the-real-ai-revolution-may-be-exploration)
 - **2026-06-11** — [Guided Shots in the Dark](https://founderarcstoneos.substack.com/p/guided-shots-in-the-dark)
@@ -224,7 +226,6 @@
 - **2026-03-04** — [Fail-Closed AI Systems](https://founderarcstoneos.substack.com/p/fail-closed-ai-systems)
 - **2026-03-03** — [AI Governance Doesn’t Fail at the Model](https://founderarcstoneos.substack.com/p/ai-governance-doesnt-fail-at-the)
 - **2026-03-02** — [AI Is Not Just a Tool — It’s a Revealer](https://founderarcstoneos.substack.com/p/ai-is-not-just-a-tool-its-a-revealer)
-- **2026-03-01** — [The Permission Problem](https://founderarcstoneos.substack.com/p/the-permission-problem) *(2026-03-01 slug)*
 - **2026-02-27** — [When Success Becomes Authority](https://founderarcstoneos.substack.com/p/when-success-becomes-authority)
 - **2026-02-25** — [The Default That Changed Everything](https://founderarcstoneos.substack.com/p/the-default-that-changed-everything)
 - **2026-02-24** — [Before You Can’t Undo](https://founderarcstoneos.substack.com/p/before-you-cant-undo)
@@ -235,4 +236,9 @@
 - **2026-02-17** — [Why Some Disagreements Never Converge (A Structural View)](https://founderarcstoneos.substack.com/p/why-some-disagreements-never-converge)
 - **2026-02-17** — [AI Slop Is a Feeling, Not a Category](https://founderarcstoneos.substack.com/p/ai-slop-is-a-feeling-not-a-category)
 - **2026-02-16** — [A Structural Mistake I Keep Seeing: When Explanation Replaces Justification](https://founderarcstoneos.substack.com/p/a-structural-mistake-i-keep-seeing)
-- **2026-02-16** — [An Orientation for Readers: Scope, Method, and Restraints](https://founderarcstoneos.substack.com/p/an-orientation-for-readers-scope)
+- **2026-02-15** — [An Orientation for Readers: Scope, Method, and Restraints](https://founderarcstoneos.substack.com/p/an-orientation-for-readers-scope)
+
+
+
+
+
