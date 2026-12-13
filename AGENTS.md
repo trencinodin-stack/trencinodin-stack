@@ -11,3 +11,4 @@
 
 - Keep links intact and use relative paths for files within this repository (`./README.md`, `./AGENTS.md`, `./llms.txt`, `./EXTERNAL_CONTRIBUTIONS.md`, `./SUBSTACK_INDEX.md`, `./CITATION.cff`, `./CITATIONS.bib`).
 - Record point-in-time statuses accurately when updating `EXTERNAL_CONTRIBUTIONS.md`.
+- Keep `SUBSTACK_INDEX.md` synchronized with published essays and avoid stale counts in summary surfaces.
