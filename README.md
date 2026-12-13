@@ -12,7 +12,7 @@
 >
 > * **Direct Audit Navigation:** [Canonical Root Manifest](#-master-attestation--canonical-root-manifest) · [16-Repo & Web Network](#-public-research-repositories--domain-network) · [System Topology](#-public-research-topology) · [Substack Index (`SUBSTACK_INDEX.md`)](./SUBSTACK_INDEX.md)
 >
-* **Essays & Citations:** [Substack Essay Index (`SUBSTACK_INDEX.md`)](./SUBSTACK_INDEX.md) · [External Contributions (`EXTERNAL_CONTRIBUTIONS.md`)](./EXTERNAL_CONTRIBUTIONS.md) · [Cite (`CITATION.cff`)](./CITATION.cff) / [`CITATIONS.bib`](./CITATIONS.bib)
+> * **Essays & Citations:** [Substack Essay Index (`SUBSTACK_INDEX.md`)](./SUBSTACK_INDEX.md) · [External Contributions (`EXTERNAL_CONTRIBUTIONS.md`)](./EXTERNAL_CONTRIBUTIONS.md) · [Cite (`CITATION.cff`)](./CITATION.cff) / [`CITATIONS.bib`](./CITATIONS.bib)
 
 # Hi there, I'm Jesse Tuohy 👋 (@trencinodin-stack)
 
