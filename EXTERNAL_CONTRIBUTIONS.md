@@ -1,4 +1,4 @@
-# External Contributions, Reviews & Bug Reports
+﻿# External Contributions, Reviews & Bug Reports
 
 *Scope Note:* This file records pull requests, bug reports, technical reviews, and correspondence by `@trencinodin-stack` on **external** repositories outside the `trencinodin-stack` canonical release manifest (`A-77-DELTA-SHIELD-LOCKED`).
 
@@ -11,9 +11,10 @@
 
 | Upstream Target | Item | Status (at capture) | Scoped Summary |
 | ----- | ----- | ----- | ----- |
-| `mbrcic/ai-safety-formalization-atlas` | [PR #90](https://github.com/mbrcic/ai-safety-formalization-atlas/pull/90) | Merged (`013976a` into `main`) | Added CT-13 supervised No-Free-Lunch example in `AISafetyAtlas/Examples/FirstContribution.lean` (closes `#28`); revised (`f0c3569`) after maintainer review to use a non-empty off-training set (`{0, 1}` over `Fin 3`) and compare data-dependent vs. constant learners via `no_free_lunch_supervised`. |
+| `mbrcic/ai-safety-formalization-atlas` | [PR #90](https://github.com/mbrcic/ai-safety-formalization-atlas/pull/90) | Merged (`013976a` into `main`) | Added CT-13 supervised No-Free-Lunch example in `AISafetyAtlas/Examples/FirstContribution.lean` (closes `#28`); revised (`f0c3569`, merged `cd719f7` into `ct-13/issue-28-use-site`) after maintainer review to use a non-empty off-training set (`{0, 1}` over `Fin 3`, checking `2 ∉ trainOn01Fin3`) and compare data-dependent vs. constant learners via `no_free_lunch_supervised`. |
 | `jdhart81/intelligence-bound-lean` | [PR #10](https://github.com/jdhart81/intelligence-bound-lean/pull/10) | Merged (`5c200a8` into `main`) | Extended axiom audit (including `check_axioms.py`) to all 22 theorems and lemmas (closes `#4`); scoped `README.md` diff (`9677788`) to `"all 22 theorems and lemmas"` after maintainer review. |
 | `jdhart81/intelligence-bound-lean` | [PR #11](https://github.com/jdhart81/intelligence-bound-lean/pull/11) | Merged | Ran `#lint` in CI and resolved its 9 findings without changing theorem statements. |
+| `jdhart81/intelligence-bound-lean` | [PR #12](https://github.com/jdhart81/intelligence-bound-lean/pull/12) | Merged (`fec1398` into `jdhart81:main`) | Non-vacuity witness for `intelligence_bound` and `data_wall` (`test/NonVacuity.lean`, closes `#5`); rebased `fix/issue-5-non-vacuity` onto `main`, resolved `.github/workflows/lean.yml` conflict to keep lint and non-vacuity steps, and updated CI to run `lake env lean -DwarningAsError=true test/NonVacuity.lean` with passing checks (`Build every proof and audit axioms`) and no conflicts. |
 
 ---
 
@@ -21,9 +22,17 @@
 
 | Upstream Target | Item | Status (at capture) | Scoped Summary |
 | ----- | ----- | ----- | ----- |
-| `jdhart81/intelligence-bound-lean` | [PR #12](https://github.com/jdhart81/intelligence-bound-lean/pull/12) | Open (rebased; checks passing) | Non-vacuity witness for `intelligence_bound` and `data_wall` (`test/NonVacuity.lean`, closes `#5`); rebased `fix/issue-5-non-vacuity` onto `main`, resolved `.github/workflows/lean.yml` conflict to keep lint and non-vacuity steps, and updated CI to run `lake env lean -DwarningAsError=true test/NonVacuity.lean` with passing checks and no conflicts. |
-| `leanprover-community/mathlib4` | [PR #46728](https://github.com/leanprover-community/mathlib4/pull/46728) | Open | `chore(Tactic): mark by_cases! as tactic_alt of by_cases` (`@[tactic_alt «tacticBy_cases_:_»]`) and `docsOnAlt` docstring adjustment. |
+| `leanprover-community/mathlib4` | [PR #46728](https://github.com/leanprover-community/mathlib4/pull/46728) | Open (under review) | `chore(Tactic): mark by_cases! as tactic_alt of by_cases` (`@[tactic_alt «tacticBy_cases_:_»]`) and `docsOnAlt` docstring adjustment. In review discussion, `@joneugster` noted friction combining `tactic_alt` with `extend_docs` and flagged losing `by_cases!` docstring examples; `@trencinodin-stack` noted `Mathlib.Tactic.ExtendDoc` is not imported in `ByCases.lean`, pointed to the existing `push Not` note in `ByCases.lean's module docstring, and asked whether the `by_cases! h : p / a < b / a ≠ b` examples should live in `ByCases.lean's module docstring or on the main `by_cases` tactic. |
 | `mccorvie/riemann-masullo` | [PR #7779](https://github.com/mccorvie/riemann-masullo/pull/7779) | Open | Updates `pr_check.yml` and `scripts/ci/{verdict,base_state,auto_merge}.py` (with unit tests in `test_verdict_base_build.py` and `test_auto_merge.py`) for build/timeout limits and saved `main` build checks (closes `#7324`). |
+
+---
+
+## Closed Pull Requests (Not Merged)
+
+| Upstream Target | Item | Status (at capture) | Scoped Summary |
+| ----- | ----- | ----- | ----- |
+| `mbrcic/ai-safety-formalization-atlas` | Nov 27 PR (*Enforce LF line endings in .gitattributes and script text writes*) | Closed (not merged) | Closed on Nov 27 (recorded alongside the 1 merged and 2 closed Nov 27 PRs in `mbrcic/ai-safety-formalization-atlas`). |
+| `mbrcic/ai-safety-formalization-atlas` | Nov 27 PR (*Fix UTF-8 encoding in scripts and guard against implicit encoding*) | Closed (not merged) | Closed on Nov 27 (recorded alongside the 1 merged and 2 closed Nov 27 PRs in `mbrcic/ai-safety-formalization-atlas`). |
 
 ---
 
@@ -54,3 +63,4 @@
 ### Append-Only Status Notes (`XAE-*`)
 
 *(No post-capture amendments recorded.)*
+
