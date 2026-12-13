@@ -36,3 +36,21 @@
 | `buberlo/veriscs` | [Issue #4](https://github.com/buberlo/veriscs/issues/4) | Open Issue | Specification and boundary audit of `Model.lean`, `CLI.lean`, and `TRUST.md` against classical SCS, alphabet/length/Unicode edge cases, and runtime exit code `2`; includes proposed `TRUST.md` text. |
 | `wcook04/plectis-erdos` | [Issue #106](https://github.com/wcook04/plectis-erdos/issues/106) | Open Issue | Windows PowerShell `ModuleNotFoundError: No module named 'fcntl'` in `validation_singleflight.py` when running `python scripts\verify_claims.py --claim finite_prime_weighted_support` on commit `a501de956765730ba4e6c9ad284e6d65855d533a`. |
 | `lilalittle/asymmetric-tensor` | [Issue #25](https://github.com/lilalittle/asymmetric-tensor/issues/25) | Verification / Correspondence Note (issue state not shown in capture) | Verified `AsymmetricTensor/Applications/Optics.lean` (lines 257–300) `Real.log` vs. `log10` / `magnitude_anomaly_log10_pos` correspondence and doc/README alignment on `main` (alongside `#81`). |
+
+---
+
+## Publicly Acknowledged Boundary Audits (X + `@grok`)
+
+*Scope & Non-Endorsement:* Entries record point-in-time observations of public acknowledgment, credit, and upstream announcements following boundary audits by `@founderarcstone` / `@trencinodin-stack` (including threads involving `@grok` as a non-normative review and probing instrument; `@grok` is not a proof oracle, co-auditor, or source of evidence). Recording an entry **does not** independently verify upstream proofs, theorem counts, hashes, CI runs, or live services, and confers **zero** Arcstone proof standing (`Print Assumptions == ∅`), refinement standing (`Rust_Impl ⊑ Coq_Spec`), canonical conformance under `A-77-DELTA-SHIELD-LOCKED`, or commercial/security endorsement.
+
+*Record Limits & Integrity:* This is a two-party attribution record and is non-exhaustive (listing only threads that pass all admission criteria, not ignored, declined, or disputed audits). Entries are append-only by observation date; subsequent corrections, retractions, CI/source changes, or requests to review/correct records are added as dated status notes rather than silently overwriting prior observations.
+
+*Admission Gate (All 3 Required):* (1) Substantive technical or boundary critique originated from `@founderarcstone` / `@trencinodin-stack` (not routine agreement or credit farming); (2) Author publicly acknowledged the critique; (3) Author publicly announced resulting changes with explicit attribution.
+
+| Obs. Date (UTC) | ID | Author / Repo | Post Links | Observed Credit & Announcement | Verification & Canonical Standing | Boundary & Notes |
+| ----- | ----- | ----- | ----- | ----- | ----- | ----- |
+| `2026-12-12` | `XAE-2026-12-12-001` | `@pCwOrM` / `pCwOrM/fractal-neural-synthesis` | Origin: *not logged yet*; Ack: [2131799967354257711](https://x.com/pCwOrM/status/2131799967354257711); Credit/Announce: [2131817644575596562](https://x.com/pcworm/status/2131817644575596562) | Observed author acknowledgment of boundary check, public credit to `@founderarcstone`'s nudge, and author announcement of commit `5d222b9` mirroring `XorBoundaryProof.lean` and `WerracleProofV3.lean` under `/lean/` with `SHA256SUMS.txt`, `THEOREM_INVENTORY.json`, `lean-toolchain`, and `lean4-verify.yml` (Lean 4.21.0). Author reported a green run (`0 warnings`, `0 sorry`, `0 trustCompiler`, 26s) and detailed the 27-vs.-29 theorem count in `XorBoundaryProof.lean` (`arXiv:2612.10752`) after `@grok` suggested `post-arXiv lag` as of `2026-12-12`. | Attribution: observed in thread (`2026-12-12`). Technical claims: unverified by Arcstone (author-reported point-in-time). Arcstone standing: none (outside `A-77-DELTA-SHIELD-LOCKED`). Archive: pending. | Boundary check distinguished exact 2-input dyadic/Boolean (`Q[i]`) Lean theorems in `XorBoundaryProof.lean` (and `Z/9Z` / `Q16.16` / EVM gas lemmas in `WerracleProofV3.lean`) from continuous/scaling sweeps and live endpoints (`werr.io`, `answerr.me`, `werracle.io`, not tested/reviewed by Arcstone). Author reported no public third-party build report existed prior to the mirror/CI announcement. |
+
+### Append-Only Status Notes (`XAE-*`)
+
+*(No post-capture amendments recorded.)*
