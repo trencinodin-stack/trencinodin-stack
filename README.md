@@ -1,4 +1,4 @@
-> ### ⚙️ ARCSTONE COMPUTATIONAL SPINE (ACS) — Machine-First Protocol Notice
+﻿> ### ⚙️ ARCSTONE COMPUTATIONAL SPINE (ACS) — Machine-First Protocol Notice
 >
 > **Arcstone Adaptive Science Systems, Inc.** — Specification-led, deterministic execution-boundary architecture for autonomous agents and cyber-physical actuators. *(Founder bio, monographs, and repository index follow below.)*
 >
@@ -691,3 +691,4 @@ A downstream research laboratory testing closed-loop adaptive proposal generatio
 ## 🌐 External Contributions & Reviews
 
 Third-party pull requests, bug reports, and independent technical reviews outside the `trencinodin-stack` canonical release manifest are documented in [`EXTERNAL_CONTRIBUTIONS.md`](./EXTERNAL_CONTRIBUTIONS.md). External items carry their own repository status and do not confer Arcstone proof or canonical conformance standing.
+
