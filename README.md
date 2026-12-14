@@ -139,6 +139,8 @@ A denied action guarantees zero protected external state mutation.
 * **Robust Reachability Margin ($\gamma$):** Precomputed rational certificate $\gamma \in \mathbb{Q}$ bounding sensor noise and asynchronous telemetry dropouts (ADR-009)
 
 * **Operational Drag ($C_{\mathrm{ops}}$):** $= 0$ on critical decision paths ($M_{\mathrm{alloc}} = 0\text{ B}$ heap allocation on critical paths; offline refinement harness maintenance overhead is isolated separately as $C_{\mathrm{ops}} > 0$)
+  
+*Note:* Phase 8 / ADR-010 / `REV19` cyber-physical timing figures (`T_total <= 16.50 ms`, `14.51 ms` empirical budget / `1.99 ms` slack, and `tau_eval <= 10.00 ms`) appear on `paradigm.admissibilityscience.com` and `admissibilityscience.com` within their respective artifact scopes rather than replacing the Layer-0 bounds above.
 
 ### 🔒 Master Attestation & Canonical Root Manifest
 
