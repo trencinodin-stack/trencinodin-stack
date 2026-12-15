@@ -1,0 +1,60 @@
+# Arcstone Terminology Crosswalk & Semantic Index
+
+**Final Draft · Non-Normative Vocabulary & Orientation Guide** · Anchor: `A-77-DELTA-SHIELD-LOCKED` · Canonical Root: `admissibilityscience.com` · Errata: `ARC-ERR-2026-001` (DOI: `10.5281/zenodo.23069559`)
+
+## 1. Origin & Why This Crosswalk Exists
+
+The Arcstone ecosystem—spanning Coq specifications (scoped to pinned proof-backed artifacts such as `specification-genesis-boundary` and `domain-projection-spec`), `#![no_std]` Rust execution boundaries (such as `arcstone-continuity-core`), machine-first provenance contracts, and Principal Invariant Architect (PIA) specifications—was not built by adapting an existing academic textbook or enterprise vendor playbook. Instead, it was constructed from first principles by an autodidactic builder who learned formal methods, runtime verification, and boundary engineering inductively while auditing live systems and designing the stack from scratch.
+
+During that design process, an internal vocabulary emerged organically. Terms such as *Specification-Genesis Boundary*, *Decoupled Refinement Airlock*, *Approval-to-Commit Drift* / *Regeneration Gap*, and *Principal Invariant Architect* were developed to express concrete engineering and epistemological distinctions cleanly—keeping deductive refinement ($I \sqsubseteq S$), semantic adequacy ($S \approx R$), and runtime non-authorization bounds ($D(a) = \mathrm{DENY} \Rightarrow \Delta_{\mathrm{external}}(a) = 0$) separated clearly in their respective scopes.
+
+At the same time, vocabulary across languages, disciplines, and communities is inherently mutable and evolving. In physical and operational reality ($R$), invariants and mechanisms matter far more than which word or label a group prefers. This crosswalk serves as a practical translation and decomposition layer: it preserves the exact internal precision of the Arcstone canonical spine while allowing academic researchers, AppSec/SRE architects, and governance/risk reviewers to map concepts into familiar terminology without confusing label alignment with formal or runtime proof standing.
+
+## 2. Scope, Layer Relationships & Epistemic Notice
+
+* **Non-Normative Orientation Only:** This document maps Arcstone canonical terms, core symbols, and outcome codes to established academic, distributed-systems, and governance vocabulary for reader orientation.
+* **No Alteration of Pinned Definitions:** External labels listed below are illustrative analogues, not normative equivalents. They do not modify, expand, or replace the scoped formal definitions, runtime bounds, or non-claims maintained in the pinned canonical repositories under `A-77-DELTA-SHIELD-LOCKED`.
+* **Label Alignment vs. Claim Equivalence:** Mapping an Arcstone term to a formal-methods, AppSec/SRE, or GRC concept indicates conceptual or functional alignment only—not that an external standard or implementation carries the same mechanized proof standing (such as Coq 8.18.0 with `Print Assumptions == ∅`) or bare-metal bounds, nor that this document establishes proof or conformance.
+* **How the Three Layers Relate (Without Implying Adequacy):** Deductive refinement ($I \sqsubseteq S$) concerns conformance of a scoped implementation/model to a specification; semantic adequacy ($S \approx R$, domain-relative modeling fidelity) concerns whether the specification fits real-world conditions (and is neither proven by a formal proof alone nor guaranteed by a runtime bound); and runtime execution enforcement ($D(a) = \mathrm{DENY} \Rightarrow \Delta_{\mathrm{external}}(a) = 0$) describes state-mutation behavior on the scoped boundary under its stated assumptions and trusted base (compiler, runtime/OS, hardware, and mediation through the gate, with protected external state defined by the applicable specification/boundary scope).
+* **Reality ($R$) as the Reference Frame:** Systems and institutions evaluate and govern execution boundaries in reality regardless of the local vocabulary they adopt.
+
+## 3. Ecosystem Terminology Crosswalk (Non-Normative Analogues)
+
+**Translation Scope (Non-Normative):** All external terms in this crosswalk are illustrative conceptual or functional analogues, not formal equivalences. Mappings are non-exhaustive, non-bidirectional, and do not transfer proof standing, runtime guarantees, certification, compliance status, or canonical authority. Exact claim semantics and evidence levels remain governed by their referenced, version-scoped artifacts.
+
+| Arcstone Canonical Term | Pinned Ecosystem Anchor | Formal Methods Analogue | AppSec / Distributed Systems / SRE Analogue | Governance & Risk Analogue |
+| ----- | ----- | ----- | ----- | ----- |
+| Deterministic Execution Boundary / Airlock ($D(a) = \mathrm{DENY} \Rightarrow \Delta_{\mathrm{external}}(a) = 0$) | `arcstone-continuity-core` (`v1.3.1-exec`); also referenced in `arcstone-mcp-sidecar` (`v0.1.0`) | Protected-state frame / safety invariant on denied actions; reference-monitor-style enforcement boundary (distinct from full non-interference) | Policy Enforcement Point (PEP) / fail-closed gate on scoped commit path (distinct from general network isolation) | Automated preventive control / boundary gate (does not by itself establish regulatory compliance) |
+| Deductive Refinement ($I \sqsubseteq S$) | `arcstone-refinement-harness` (`v0.1.0`), `arcstone-airlock-blueprint` (`v0.1.0`) | Behavioral refinement / forward simulation; translation validation (Charon / Aeneas / Coq) relative to formal model for pinned artifacts | Static verification / conformance of scoped model or crate to specification | Control-specification conformance / design-property verification (not a complete audit conclusion) |
+| Semantic Adequacy ($S \approx R$) | `specification-genesis-boundary` (`v0.1.0`), PIA specification references | Domain-relative modeling adequacy / specification validation (informal correspondence; not a formal equivalence proof) | Requirements alignment / domain-model fidelity to real-world conditions | Model validation / control-objective adequacy (distinct from demonstrated operating effectiveness over time) |
+| Specification-Genesis Boundary | `specification-genesis-boundary` (`v0.1.0`), `arcstone-machinefirst-spec` (`v0.1.2`) | Formalization gap / epistemic boundary of formal specifications (does not imply $S \approx R$ holds) | Initial or evolving specification-to-reality gap; unmodeled edge-case exposure | Scope boundary / unmodeled tail-risk and assumption limits |
+| Decoupled Refinement Airlock ($C_{\mathrm{ops}} = 0$ runtime vs. $C_{\mathrm{ops}} > 0$ offline) | `arcstone-refinement-harness` (`v0.1.0`), `arcstone-airlock-blueprint` (`v0.1.0`) | Offline refinement / proof-checking separation (e.g., `coqchk`) outside the production execution path | Out-of-band verification / CI attestation with no added in-scope refinement overhead on the critical runtime path | Architecturally separated assurance (distinct from organizational/second-line independence) |
+| Approval-to-Commit Drift (also associated with Regeneration Gap) | `arcstone-treasury-bind` (`v0.1.0`), `ARC-SPEC-2026-BIND-01` | Approval-to-commit authorization binding; related to TOCTOU and consistency properties (distinct from general linearizability) | Time-of-Check to Time-of-Use (TOCTOU) race / stale-context or regenerated-proposal commit mismatch | Stale-authorization execution / payload-to-approval drift risk |
+| Continuous-to-Discrete Domain Projection ($\Pi_{\mathrm{domain}}$, $\gamma \in \mathbb{Q}$) | `domain-projection-spec` (`v0.1.0` / ADR-009 / ADR-010) | Hybrid-system / continuous-to-discrete abstraction with rational margin parameter ($\gamma \in \mathbb{Q}$ as a certificate input under stated conditions) | Sensor-to-actuator safety envelope / bounded-drift gate (distinct from physical hardware interlocks or safety certification) | Cyber-physical safety-envelope / margin-bound control limit |
+| Machine-First Epistemic Contract & Provenance | `arcstone-machinefirst-spec` (`v0.1.2`), `REFINEMENT-AUDIT-2026-V1.json` | Machine-readable claim/evidence metadata and theorem proof-assumption reports (e.g., `Print Assumptions == ∅`) | Artifact integrity digests (e.g., SHA-256) and provenance/attestation records (exact signing/SLSA details are artifact-specific) | Integrity-verifiable evidence / chain-of-custody metadata (not automatically an immutable audit trail without retention and custody controls) |
+| Principal Invariant Architect (PIA) | PIA specification & architecture role definition | Verification / formal-methods architecture role | Principal security, platform, or reliability architecture role | Technical boundary/risk architecture role (ecosystem role; not a statutory risk-officer title) |
+
+## 4. Semantic & Operational Index (Non-Normative Orientation)
+
+**Index Scope (Non-Normative):** This index summarizes key symbols, reported bounds, and outcome codes referenced in Arcstone documentation for orientation only. Exact definitions, proof obligations, evidence classifications, and normative rules reside in the pinned repositories and `ARC-ERR-2026-001`.
+
+### Key Symbols, Reported Bounds & Phase Context
+
+* **$I_1$ (Non-Authorization Safety Invariant):** $D(a) = \mathrm{DENY} \Rightarrow \Delta_{\mathrm{external}}(a) = 0$; within its scoped boundary, a denied action produces zero protected external state mutation attributable to action $a$.
+* **$C_{\mathrm{ops}}$ (Scoped Operational Drag):** $C_{\mathrm{ops}} = 0$ on scoped critical runtime decision paths (meaning no added refinement-harness overhead on the critical runtime path, not zero total compute or zero latency), while offline refinement/verification overhead is separated as $C_{\mathrm{ops}} > 0$.
+* **$M_{\mathrm{alloc}}$ & $S_{\max}$ (Memory & Envelope Bounds):** $M_{\mathrm{alloc}} = 0\text{ B}$ (zero heap allocation on the scoped critical path) and $S_{\max} \le 4096\text{ B}$ (4096 B static buffer/envelope ceiling in `#![no_std]` contexts; exact buffer/frame/payload usage depends on the specific artifact).
+* **$\tau_{\mathrm{override}}$ & $\Delta t_{\max}$ (Timing Bounds):** $\tau_{\mathrm{override}} \le 11.99\text{ ms}$ and $\Delta t_{\max} \le 13.19\text{ ms}$ are phase-scoped timing bounds documented in domain-projection/actuation materials (other surfaces and phases document separate budgets such as $\tau_{\mathrm{eval}} \le 10.00\text{ ms}$ and $T_{\mathrm{total}} \le 16.50\text{ ms}$ within their respective artifact scopes; do not combine across phases without the applicable canonical definitions).
+* **$\Pi_{\mathrm{domain}}$ & $\gamma \in \mathbb{Q}$ (Projection & Margin Parameter):** $\Pi_{\mathrm{domain}}$ denotes continuous-to-discrete domain projection and $\gamma \in \mathbb{Q}$ denotes a rational margin parameter serving as an input/component to discrete Bellman-Gronwall reachability/error bounds under stated assumptions (rationality alone does not constitute certification).
+
+### Outcome / Exit-Code Reference (ARC-ERR-2026-001)
+
+| Code | Label | Non-Normative Orientation Note |
+| ----- | ----- | ----- |
+| `0` | `PASS` | Admissible / scoped check passed under applicable rules |
+| `10` | `FREEZE` | Hold / freeze or scheduling state per `ARC-ERR-2026-001` and artifact scope (outside the core outcome lattice where specified) |
+| `12` | `PWC` | Pending Worker Clearance per `ARC-ERR-2026-001` (policy/witness condition outcome where applicable) |
+| `30` | `CORRUPT` | Integrity or data/state corruption condition detected |
+| `32` | `REFUSAL` | Explicit refusal / non-admissible outcome |
+| `40` | `BREACH` | Invariant or boundary breach condition |
+
+**Outcome Precedence & Scope Note:** Outcome codes do not by themselves specify recovery transitions, commit completion, or full authorization semantics beyond their referenced artifact scope; see `ARC-ERR-2026-001` and canonical manifests for governing ordering rules (such as precedence/dominance and scheduling-yield treatment). Canonical sources and version lineage reside in the pinned repositories and manifests anchored at `admissibilityscience.com` and `ARC-ERR-2026-001` (DOI: `10.5281/zenodo.23069559`).
