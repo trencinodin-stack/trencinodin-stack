@@ -2,7 +2,7 @@
 
 *Scope Note:* This file records pull requests, bug reports, technical reviews, and correspondence by `@trencinodin-stack` on **external** repositories outside the `trencinodin-stack` canonical release manifest (`A-77-DELTA-SHIELD-LOCKED`).
 
-- **Methodological Basis (Non-Normative):** External boundary checks record point-in-time structural mappings of specification, proof, and code seams (`I ⊑ S` vs. `S ≈ R`) without claiming normative authority or canonical standing. See `docs/METHODOLOGY_BOUNDARY_CHECKS.md` for full methodological context and AI guardrails.
+- **Methodological Basis (Non-Normative):** External boundary checks record point-in-time structural mappings of specification, proof, and code seams (`I ⊑ S` vs. `S ≈ R`) without claiming normative authority or canonical standing. See [docs/METHODOLOGY_BOUNDARY_CHECKS.md](docs/METHODOLOGY_BOUNDARY_CHECKS.md) for full methodological context and AI guardrails.
 
 - **No Canonical Inheritance:** External activity does not confer Arcstone proof standing (`Print Assumptions == ∅`), refinement-harness standing (`Rust_Impl ⊑ Coq_Spec`), or canonical conformance status under `arcstone-spec-epistemic-01` or `ARC-ERR-2026-001`.
 - **Point-in-Time Status:** Item statuses reflect what was visible in captured threads/screenshots and should be verified directly against each upstream repository for later changes.
