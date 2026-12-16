@@ -1,4 +1,4 @@
-# External Contributions, Reviews & Bug Reports
+﻿# External Contributions, Reviews & Bug Reports
 
 *Scope Note:* This file records pull requests, bug reports, technical reviews, and correspondence by `@trencinodin-stack` on **external** repositories outside the `trencinodin-stack` canonical release manifest (`A-77-DELTA-SHIELD-LOCKED`).
 
