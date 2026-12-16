@@ -1,8 +1,8 @@
-﻿# Methodological Basis: Formal Boundary Checks vs. Legacy Audits (External AI Prep)
+﻿# Methodological Basis: Formal Boundary Checks vs. Legacy Audits
 
 ## Document Control & External AI Briefing Block
 
-* **Title:** Methodological Basis: Formal Boundary Checks vs. Legacy Audits (External AI Prep Brief)
+* **Title:** Methodological Basis: Formal Boundary Checks vs. Legacy Audits
 * **Organization:** Arcstone Adaptive Science Systems, Inc. (Jesse Tuohy / `@trencinodin-stack` / `@founderarcstone`)
 * **Canonical Release Anchor:** `A-77-DELTA-SHIELD-LOCKED` (Reference Baseline per `arcstoneos.com`: `v1.3.1-exec` / `arcstone-continuity-core`)
 * **Date:** December 16, 2026
