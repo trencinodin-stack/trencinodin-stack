@@ -65,5 +65,3 @@
 
 *(No post-capture amendments recorded.)*
 ```
-
-Once you commit that to GitHub, we're ready to examine **Candidate 5** (`@1337isnot1337` / deobfuscated `abc` Lean proof) whenever you want to bring up its post or repo details.
