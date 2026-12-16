@@ -1,7 +1,7 @@
 ﻿# Arcstone Research — Substack Index (`founderarcstoneos.substack.com`)
 
 > **Master Anchor:** `A-77-DELTA-SHIELD-LOCKED` · **Canonical Publication:** [founderarcstoneos.substack.com](https://founderarcstoneos.substack.com/) · **Profile Root:** [`README.md`](./README.md)  
-> **Coverage:** 153 Published Posts (February 15, 2026 – December 11, 2026) · **Scope:** Non-normative expository, architectural, and synthesis essays supporting the Arcstone Computational Spine (ACS). Links and dates are maintained alongside the canonical `posts.csv` export (138 prior rows; `type = newsletter`, `is_published = True`, plus December 2026 publications).
+> **Coverage:** 153 Published Posts (February 15, 2026 – December 11, 2026) · **Scope:** Non-normative expository, architectural, and synthesis essays supporting the Arcstone Computational Spine (ACS). Posts act as a point-in-time record ("rear-view mirror") of framing around publication dates and do not override pinned repository manifests, [`TERMINOLOGY_CROSSWALK.md`](./TERMINOLOGY_CROSSWALK.md), or [`EXTERNAL_CONTRIBUTIONS.md`](./EXTERNAL_CONTRIBUTIONS.md) (external boundary threads are tracked separately under `METHODOLOGY_BOUNDARY_CHECKS.md`). Links and dates are maintained alongside the canonical `posts.csv` export (138 prior rows; `type = newsletter`, `is_published = True`, plus December 2026 publications).
 
 ---
 
@@ -74,7 +74,7 @@
 
 ---
 
-## 📚 Complete Chronological Archive (150 Published Posts)
+## 📚 Complete Chronological Archive (153 Published Posts)
 
 ### December 2026 (15 Posts)
 - **2026-12-11** — [The Commitment–Correction Gap: A Unified Architecture for Bounded AI & Sovereign Substrate Governance](https://founderarcstoneos.substack.com/p/the-commitmentcorrection-gap-a-unified)
