@@ -64,4 +64,3 @@
 ### Append-Only Status Notes (`XAE-*`)
 
 *(No post-capture amendments recorded.)*
-```
