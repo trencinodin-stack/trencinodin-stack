@@ -1,4 +1,4 @@
-# Arcstone Terminology Crosswalk & Semantic Index
+﻿# Arcstone Terminology Crosswalk & Semantic Index
 
 **Non-Normative Vocabulary & Orientation Guide** · Anchor: `A-77-DELTA-SHIELD-LOCKED` · Canonical Root: `admissibilityscience.com` · Errata: `ARC-ERR-2026-001` (DOI: `10.5281/zenodo.23069559`)
 
@@ -33,6 +33,7 @@ At the same time, vocabulary across languages, disciplines, and communities is i
 | Continuous-to-Discrete Domain Projection ($\Pi_{\mathrm{domain}}$, $\gamma \in \mathbb{Q}$) | `domain-projection-spec` (`v0.1.0` / ADR-009 / ADR-010) | Hybrid-system / continuous-to-discrete abstraction with rational margin parameter ($\gamma \in \mathbb{Q}$ as a certificate input under stated conditions) | Sensor-to-actuator safety envelope / bounded-drift gate (distinct from physical hardware interlocks or safety certification) | Cyber-physical safety-envelope / margin-bound control limit |
 | Machine-First Epistemic Contract & Provenance | `arcstone-machinefirst-spec` (`v0.1.2`), `REFINEMENT-AUDIT-2026-V1.json` | Machine-readable claim/evidence metadata and theorem proof-assumption reports (e.g., `Print Assumptions == ∅`) | Artifact integrity digests (e.g., SHA-256) and provenance/attestation records (exact signing/SLSA details are artifact-specific) | Integrity-verifiable evidence / chain-of-custody metadata (not automatically an immutable audit trail without retention and custody controls) |
 | Principal Invariant Architect (PIA) | Non-repo role/title used in Zenodo documents and social-media titles (not a pinned repo or `README.md` artifact) | Verification / formal-methods architecture role | Principal security, platform, or reliability architecture role | Technical boundary/risk architecture role (ecosystem role; not a statutory risk-officer title) |
+| Boundary Cartography / Architectural Mapping (vs. Gatekeeping) | `EXTERNAL_CONTRIBUTIONS.md`, `docs/METHODOLOGY_BOUNDARY_CHECKS.md` (non-normative methodological posture) | Structural proof-seam and assumption analysis (identifying where `I ⊑ S` ends and `S ≈ R` begins, without acting as a proof oracle or certifying body) | Non-intrusive architecture / threat-surface mapping (distinct from compliance sign-off, blocking authority, or vendor certification) | Independent structural observation / non-binding gap mapping (distinct from statutory auditing, regulatory accreditation, or gatekeeper jurisdiction) |
 
 ## 4. Semantic & Operational Index (Non-Normative Orientation)
 
