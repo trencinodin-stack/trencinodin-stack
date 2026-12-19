@@ -8,6 +8,7 @@
 - [README.md](./README.md): Primary profile, ecosystem map, pinned releases, monographs, and claim-scope rules.
 - [AGENTS.md](./AGENTS.md): Repository instructions and operating constraints for AI agents and automated auditors.
 - [EXTERNAL_CONTRIBUTIONS.md](./EXTERNAL_CONTRIBUTIONS.md): Point-in-time log of external PRs, bug reports, and technical reviews outside the canonical release manifest.
+- [docs/METHODOLOGY_BOUNDARY_CHECKS.md](./docs/METHODOLOGY_BOUNDARY_CHECKS.md): Non-normative methodological note contrasting point-in-time boundary checks with legacy audits.
 - [SUBSTACK_INDEX.md](./SUBSTACK_INDEX.md): Index of Substack essays associated with the profile (personal commentary; non-normative, not a specification or proof claim).
 - [TERMINOLOGY_CROSSWALK.md](./TERMINOLOGY_CROSSWALK.md): Non-normative vocabulary crosswalk and semantic/operational orientation index (analogues only; does not confer proof standing, runtime guarantees, or claim equivalence).
 - [CITATION.cff](./CITATION.cff): Citation metadata in CFF format.
@@ -17,3 +18,4 @@
 
 - [admissibilityscience.com](https://admissibilityscience.com): Canonical web and machine-ingestion root.
 - [paradigm.admissibilityscience.com](https://paradigm.admissibilityscience.com): Domain Projection Paradigm edge specification surface.
+- [arcstoneos.com](https://www.arcstoneos.com/): Runtime boundary reference surface (anchored to A-77-DELTA-SHIELD-LOCKED; errata ARC-ERR-2026-001).

@@ -5,9 +5,10 @@ type: dataset
 authors:
   - family-names: "Tuohy"
     given-names: "Jesse"
+    orcid: "https://orcid.org/0009-0008-4661-1540"
 repository-code: "https://github.com/trencinodin-stack/trencinodin-stack"
 url: "https://admissibilityscience.com"
-abstract: "Index and metadata for the trencinodin-stack research profile, canonical specifications, monographs, and non-normative essay/contribution records under master baseline A-77-DELTA-SHIELD-LOCKED."
+abstract: "Index and metadata for the trencinodin-stack research profile, canonical specifications, monographs, and non-normative essay/contribution records under master baseline A-77-DELTA-SHIELD-LOCKED (errata ARC-ERR-2026-001)."
 keywords:
   - "AI Safety"
   - "Admissibility Science"
@@ -17,7 +18,7 @@ keywords:
   - "Arcstone Computational Spine"
   - "Verification-Cost Inversion"
 version: "A-77-DELTA-SHIELD-LOCKED"
-date-released: "2026-12-13"
+date-released: "2026-12-19"
 identifiers:
   - type: url
     value: "https://admissibilityscience.com"
@@ -25,6 +26,9 @@ identifiers:
   - type: url
     value: "https://founderarcstoneos.substack.com/"
     description: "Substack publication (non-normative personal commentary)"
+  - type: doi
+    value: "10.5281/zenodo.23069559"
+    description: "Master Errata Overlay (ARC-ERR-2026-001)"
   - type: other
     value: "A-77-DELTA-SHIELD-LOCKED"
     description: "Master Architectural Anchor"

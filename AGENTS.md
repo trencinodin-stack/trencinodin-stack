@@ -14,3 +14,4 @@
 - Treat `TERMINOLOGY_CROSSWALK.md` as a non-normative orientation and vocabulary translation aid; do not treat external analogues, symbol summaries, or crosswalk mappings as canonical definitions, formal proof standing, runtime guarantees, or claim equivalence.
 - Record point-in-time statuses accurately when updating `EXTERNAL_CONTRIBUTIONS.md`.
 - Keep `SUBSTACK_INDEX.md` synchronized with published essays and avoid stale counts in summary surfaces.
+- Anchor canonical claims to `A-77-DELTA-SHIELD-LOCKED` and `ARC-ERR-2026-001`; do not promote internal working baselines (such as `v1.4.7-EXEC` or unverified captures) into canonical conformance claims.
