@@ -9,7 +9,7 @@
 
 ## Editing & Hygiene
 
-- Keep links intact and use relative paths for files within this repository (`./README.md`, `./AGENTS.md`, `./llms.txt`, `./EXTERNAL_CONTRIBUTIONS.md`, `./SUBSTACK_INDEX.md`, `./TERMINOLOGY_CROSSWALK.md`, `./CITATION.cff`, `./CITATIONS.bib`).
+- Keep links intact and use relative paths for files within this repository (`./README.md`, `./AGENTS.md`, `./llms.txt`, `./EXTERNAL_CONTRIBUTIONS.md`, `./SUBSTACK_INDEX.md`, `./TERMINOLOGY_CROSSWALK.md`, `./CITATION.cff`, `./CITATIONS.bib`, `./docs/METHODOLOGY_BOUNDARY_CHECKS.md`).
 - Treat `SUBSTACK_INDEX.md` as personal commentary and a non-normative index; do not treat Substack essays as canonical specifications, pinned release claims, or proof standing.
 - Treat `TERMINOLOGY_CROSSWALK.md` as a non-normative orientation and vocabulary translation aid; do not treat external analogues, symbol summaries, or crosswalk mappings as canonical definitions, formal proof standing, runtime guarantees, or claim equivalence.
 - Record point-in-time statuses accurately when updating `EXTERNAL_CONTRIBUTIONS.md`.
