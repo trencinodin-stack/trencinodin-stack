@@ -277,6 +277,8 @@ Synthesizes *Information Physics* (thermodynamic bounds), *Sovereign Substrate E
 }
 ```
 
+#### Manuscript Checksum Verification
+
 ```bash
 # Volume 1 Verification (expected SHA-256 to be added upon local PDF release publication)
 sha256sum Information_Physics_KDP_24_Finalv.pdf
@@ -510,7 +512,7 @@ A lean deterministic reference implementation preserving selected execution-boun
 
 * **Anchor DOI:** [10.5281/zenodo.24041851](https://doi.org/10.5281/zenodo.24041851) *(shared Zenodo record with `ARC-MONO-2026-REFINEMENT-01`)*
 
-* **Machine Discovery:** `/machinefirst.txt` (`v0.1.2`), `/llms.txt`, and `/AGENTS.md` (Cloudflare Pages Edge)
+* **Machine Discovery:** `/machinefirst.txt` (`v0.1.2`), `/llms.txt`, and `/AGENTS.md` (Cloudflare Pages Edge; `arcstone-airlock-blueprint` entries pruned from edge/manifest surfaces)
 
   The Phase 8 specification defining the continuous-to-discrete domain projection paradigm (`ARC-SPEC-2026-DPP-01`). Bridges high-rate cyber-physical sensors to discrete deterministic predicates via Plonkish 64-bit boolean decomposition gates ($G_1\text{–}G_6$), mechanical stop ($M_{\mathrm{stop}}$) bounds, and offline Bellman-Gronwall reachability certificates ($\gamma \in \mathbb{Q}$). Mechanized proofs in Coq 8.18.0 (`Print Assumptions == ∅`) verify that projection preserves Invariant $I_1$ and Monotonicity $I_2$, compiling to bare-metal `thumbv7em-none-eabihf` with $M_{\mathrm{alloc}} = 0\text{ B}$ and $S_{\max} \le 4096\text{ B}$.
 
@@ -536,22 +538,14 @@ The `#[no_std]` reference implementation executing financial admission invariant
 
 [**arcstone-refinement-harness**](https://github.com/trencinodin-stack/arcstone-refinement-harness)
 
-- **Status:** PINNED (`v0.1.0`) / REFINEMENT HARNESS (offline $C_{\mathrm{ops}} > 0$ absorber)
-
-- **Role:** Mechanized translation validation, Charon LLBC extraction, Aeneas Coq functional emission, and forward safety simulation checks ($\mathrm{Rust\_Impl} \sqsubseteq \mathrm{Coq\_Spec}$)
-
-- **Monograph:** `ARC-MONO-2026-REFINEMENT-01`
-
-- **Anchor:** `A-77-DELTA-SHIELD-LOCKED` | **DOI:** [10.5281/zenodo.24041851](https://doi.org/10.5281/zenodo.24041851) *(shared Zenodo record with DPP)*
-
-- **Assurance Standard:** Coq 8.18.0 kernel validation via `coqchk`; `Print Assumptions == ∅` for scoped theorems
-
-- **Proof Receipt:** [`docs/attestations/REFINEMENT-AUDIT-2026-V1.json`](https://github.com/trencinodin-stack/arcstone-refinement-harness/blob/main/docs/attestations/REFINEMENT-AUDIT-2026-V1.json) (`REFINEMENT-PROOF-CHAIN-CLOSED`)
-
-- **Machine Discovery:** [`MACHINEFIRST.md`](https://github.com/trencinodin-stack/arcstone-refinement-harness/blob/main/MACHINEFIRST.md) (`v0.1.2`), `/llms.txt`, and `/AGENTS.md`
-  
+* **Status:** PINNED (`v0.1.0`) / REFINEMENT HARNESS (offline $C_{\mathrm{ops}} > 0$ absorber)
+* **Role:** Mechanized translation validation, Charon LLBC extraction, Aeneas Coq functional emission, and forward safety simulation checks ($\mathrm{Rust\_Impl} \sqsubseteq \mathrm{Coq\_Spec}$)
+* **Monograph:** `ARC-MONO-2026-REFINEMENT-01`
+* **Anchor:** `A-77-DELTA-SHIELD-LOCKED` | **DOI:** [10.5281/zenodo.24041851](https://doi.org/10.5281/zenodo.24041851) *(shared Zenodo record with DPP)*
+* **Assurance Standard:** Coq 8.18.0 kernel validation via `coqchk`; `Print Assumptions == ∅` for scoped theorems
+* **Proof Receipt:** [`docs/attestations/REFINEMENT-AUDIT-2026-V1.json`](https://github.com/trencinodin-stack/arcstone-refinement-harness/blob/main/docs/attestations/REFINEMENT-AUDIT-2026-V1.json) (`REFINEMENT-PROOF-CHAIN-CLOSED`)
+* **Machine Discovery:** [`MACHINEFIRST.md`](https://github.com/trencinodin-stack/arcstone-refinement-harness/blob/main/MACHINEFIRST.md) (`v0.1.2`), `/llms.txt`, and `/AGENTS.md`
   A downstream verification harness and simulation proving ground for the Arcstone Computational Spine. Absorbs formal verification maintenance overhead ($C_{\mathrm{ops}} > 0$) offline from frozen reference crates, extracting LLBC via Charon, translating to Coq 8.18.0 via Aeneas, and checking one-way forward simulation ($\mathrm{Rust\_Impl} \sqsubseteq \mathrm{Coq\_Spec}$) and capability tripping with `Print Assumptions == ∅` for scoped theorems.
-
 ### 9. Arcstone Airlock Blueprint (Turnkey Downstream Verification Template)
 
 [**arcstone-airlock-blueprint**](https://github.com/trencinodin-stack/arcstone-airlock-blueprint)
