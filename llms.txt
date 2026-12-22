@@ -10,7 +10,7 @@
 - [EXTERNAL_CONTRIBUTIONS.md](./EXTERNAL_CONTRIBUTIONS.md): Point-in-time log of external PRs, bug reports, and technical reviews outside the canonical release manifest.
 - [docs/METHODOLOGY_BOUNDARY_CHECKS.md](./docs/METHODOLOGY_BOUNDARY_CHECKS.md): Non-normative methodological note contrasting point-in-time boundary checks with legacy audits.
 - [SUBSTACK_INDEX.md](./SUBSTACK_INDEX.md): Index of Substack essays associated with the profile (personal commentary; non-normative, not a specification or proof claim).
-- [TERMINOLOGY_CROSSWALK.md](./TERMINOLOGY_CROSSWALK.md): Non-normative vocabulary crosswalk and semantic/operational orientation index (analogues only; does not confer proof standing, runtime guarantees, or claim equivalence).
+- [TERMINOLOGY_CROSSWALK.md](./TERMINOLOGY_CROSSWALK.md) ([raw](https://raw.githubusercontent.com/trencinodin-stack/trencinodin-stack/main/TERMINOLOGY_CROSSWALK.md)): Non-normative vocabulary crosswalk and semantic/operational orientation index (analogues only; does not confer proof standing, runtime guarantees, or claim equivalence).
 - [CITATION.cff](./CITATION.cff): Citation metadata in CFF format.
 - [CITATIONS.bib](./CITATIONS.bib): BibTeX citation entries.
 
