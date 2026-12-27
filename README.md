@@ -302,7 +302,7 @@ The Deterministic Admissibility Engineering (DAE) academic specification suite i
 
 * **Bare-Metal State Gatekeeping Spec (Zenodo DOI):** [10.5281/zenodo.23602603](https://doi.org/10.5281/zenodo.23602603) (`ARC-SPEC-DETERM-SCHEMA-005`)
 
-* **Inverse Specification Monograph (Zenodo DOI):** [10.5281/zenodo.23574285](https://doi.org/10.5281/zenodo.23574285)
+* **Inverse Specification Monograph (Zenodo DOI):** [10.5281/zenodo.23574285](https://doi.org/10.5281/zenodo.23574285) *(4-repo scope; no re-tag)*
 
 * **Functorial Order Dynamics Monograph (Zenodo DOI):** [10.5281/zenodo.23525986](https://doi.org/10.5281/zenodo.23525986) *(shared Zenodo record with Volume 3)*
 
@@ -360,7 +360,7 @@ Pinned canonical repositories and runtimes across `trencinodin-stack` reference 
 | ----- | ----- | ----- |
 | `ARC-SPEC-2026-BIND-01` | [10.5281/zenodo.24119501](https://doi.org/10.5281/zenodo.24119501) | **Deterministic Financial Admission: Content-Addressable Binding, TOCTOU Elimination, and Operational Risk Invariants for Institutional Treasury Rails** — 96-byte `ExecutionPermit` wire token, zero-heap gating, and closed 7-state settlement automaton. |
 | `ARC-PUB-2026-DAE-01` | [10.5281/zenodo.23967282](https://doi.org/10.5281/zenodo.23967282) | **Deterministic Admissibility Engineering: Mechanized Type Theory, Bare-Metal Clamps, and the Regeneration Gap** — Formal microarchitectural translation bridge, empty-axiom Coq invariants, and bare-metal clamps. |
-| `ARC-SPEC-INV-001` | [10.5281/zenodo.23574285](https://doi.org/10.5281/zenodo.23574285) | **Inverse Specification: Emergent Higher-Order Formalisms in Bare-Metal Realization** — Post-hoc category-theoretic verification arising from bare-metal $O(1)$ and zero-heap constraints. |
+| `ARC-SPEC-INV-001` | [10.5281/zenodo.23574285](https://doi.org/10.5281/zenodo.23574285) *(4-repo scope; no re-tag)* | **Inverse Specification: Emergent Higher-Order Formalisms in Bare-Metal Realization** — Post-hoc category-theoretic verification arising from bare-metal $O(1)$ and zero-heap constraints. |
 | `ARC-SPEC-AEA-001` | [10.5281/zenodo.23602191](https://doi.org/10.5281/zenodo.23602191) | **Active Epistemic Anchoring: Real-Time Deterministic Convergence Across Autonomous AI Retrieval Systems** — Closed-loop methodology for real-time semantic convergence across search-grounded AI knowledge graphs (`A-77-DELTA-SHIELD-LOCKED`). |
 | `ARC-SPEC-DETERM-SCHEMA-005` | [10.5281/zenodo.23602603](https://doi.org/10.5281/zenodo.23602603) | **Structural Invariance Under Non-Deterministic Retries: A Comparative Synthesis of Semantic State Gatekeeping in Autonomous AI Fabrics** — Formalizing the schema fallacy and bare-metal gatekeeping at the resource actuator boundary. |
 | `ARC-SPEC-AGENT-HCE-001` | [10.5281/zenodo.23076445](https://doi.org/10.5281/zenodo.23076445) | Arcstone Systems Architecture Specification: Deterministic Deployment of an Autonomous AI Agent in a High-Consequence Environment |
