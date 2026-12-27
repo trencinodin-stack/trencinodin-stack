@@ -71,5 +71,5 @@
 - `2026-12-21` (`XAE-2026-12-21-001`): Initial point-in-time capture of `protected-transfer` CI/doc-drift update (`a132cb5`, `d5ec0c3`); re-audit scheduled post-Wednesday upgrade and OtterSec re-attestation.
 - `2026-12-21` (`XAE-2026-12-21-001`): Linked announcement/correction status `2135106974668710144` (`@DenysNUTY`) in the `Post Links` column.
 - `2026-12-21` (`XAE-2026-12-21-001`): Linked GitHub Actions workflow run `#3` (`50869309564` on `main`, `a132cb5`) in the `Post Links` column.
-- `2026-12-27` (`XAE-2026-12-22-001`): Recorded `AdelosLabs/frccrprotocol` review lineage (`1d92500` through `f704f6a`), Dec 24 `afbef9f` local confirmation on `af762d5`, and open TCB notes; held `anza-xyz/agave` `v4.5.2` (`cc3309b`) out of the log pending the three admission gates[cite: 25, 26, 27].
+- `2026-12-27` (`XAE-2026-12-22-001`): Recorded `AdelosLabs/frccrprotocol` review lineage (`1d92500` through `f704f6a`), Dec 24 `afbef9f` local confirmation on `af762d5`, and open TCB notes; held `anza-xyz/agave` `v4.5.2` (`cc3309b`) out of the log pending the three admission gates.
 - `2026-12-27` (`XAE-2026-12-22-001`): Linked follow-up/build post `2136032466687139875` (`@DaffyDudzz`) in the `Post Links` column.
