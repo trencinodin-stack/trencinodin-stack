@@ -2,20 +2,21 @@
 
 ## Document Control & External AI Briefing Block
 
-* **Title:** Methodological Basis: Formal Boundary Checks vs. Legacy Audits
-* **Organization:** Arcstone Adaptive Science Systems, Inc. (Jesse Tuohy / `@trencinodin-stack` / `@founderarcstone`)
-* **Canonical Release Anchor:** `A-77-DELTA-SHIELD-LOCKED` (Reference Baseline per `arcstoneos.com`: `v1.3.1-exec` / `arcstone-continuity-core`)
-* **Date:** December 19, 2026
-* **Status:** Published Reference (Non-Normative; Reconciled to December 19 Baseline)
-* **Related Specifications & Artifacts:** `arcstone-spec-epistemic-01`, `ARC-ERR-2026-001`, `ARC-SPEC-2026-BIND-01 (REV-11)`, `ADR-010`, `TERMINOLOGY_CROSSWALK.md`, `EXTERNAL_CONTRIBUTIONS.md`, `ARC-SPEC-2026-FIN-NAV-01 (REV-14)`, `ARCSTONE-SPEC-PIA-001 (v1.2.1-final)`
-* **Canonical Surfaces & URLs:**
-  * Runtime Reference Surface: `https://www.arcstoneos.com/`
-  * Engagement & Onboarding Surface: `https://www.arcstoneos.com/getstarted/`
-  * Primary Stack Repository: `https://github.com/trencinodin-stack/trencinodin-stack`
-  * Theory, Axioms & Monographs: `https://admissibilityscience.com`
-  * Paradigm & Projection Framing: `https://paradigm.admissibilityscience.com`
-  * Canonical Registry Index: `https://arcstonescienceauthority.org`
-  * Essay Archive (Non-Normative Commentary): `https://founderarcstoneos.substack.com`
+- **Title:** Methodological Basis: Formal Boundary Checks vs. Legacy Audits
+- **Organization:** Arcstone Adaptive Science Systems, Inc. (Jesse Tuohy / `@trencinodin-stack` / `@founderarcstone`)
+- **Canonical Release Anchor:** `A-77-DELTA-SHIELD-LOCKED` (Reference Baseline per `arcstoneos.com`: `v1.3.1-exec` / `arcstone-continuity-core`)
+- **Date:** December 19, 2026 (Baseline)
+- **Status:** Published Reference (Non-Normative; Reconciled to December 19 Baseline)
+- **Post-Merge Note (Dec 27, 2026):** Reconciled with `TERMINOLOGY_CROSSWALK.md` PR #4 (`082bd27`), which added the non-normative **Constraint-First, Syntax-Second** entry (`ARC-PUB-2026-INV01` / `ARC-SPEC-INV-001`, DOI: `10.5281/zenodo.23574285`).
+- **Related Specifications & Artifacts:** `arcstone-spec-epistemic-01`, `ARC-ERR-2026-001`, `ARC-SPEC-2026-BIND-01 (REV-11)`, `ADR-010`, `TERMINOLOGY_CROSSWALK.md`, `EXTERNAL_CONTRIBUTIONS.md`, `ARC-SPEC-2026-FIN-NAV-01 (REV-14)`, `ARCSTONE-SPEC-PIA-001 (v1.2.1-final)`
+- **Canonical Surfaces & URLs:**
+  - Runtime Reference Surface: `https://www.arcstoneos.com/`
+  - Engagement & Onboarding Surface: `https://www.arcstoneos.com/getstarted/`
+  - Primary Stack Repository: `https://github.com/trencinodin-stack/trencinodin-stack`
+  - Theory, Axioms & Monographs: `https://admissibilityscience.com`
+  - Paradigm & Projection Framing: `https://paradigm.admissibilityscience.com`
+  - Canonical Registry Index: `https://arcstonescienceauthority.org`
+  - Essay Archive (Non-Normative Commentary): `https://founderarcstoneos.substack.com`
 
 **Core Distinction:** Legacy audits inspect temporary human compliance during episodic observation windows; boundary checks record point-in-time structural mappings of specification, proof, and code seams—distinguishing implementation-to-specification refinement (`I ⊑ S`, where `I` is implementation and `S` is specification, separate from invariants `I1–I3`) from semantic or real-world adequacy (`S ≈ R`)—without claiming institutional or normative authority over external repositories.
 
@@ -27,7 +28,7 @@ This briefing document sets out the methodological framing for external AI syste
 
 On the runtime and engagement surfaces, Arcstone separates upstream action proposals from execution-boundary checks, documents scoped operational bounds (`C_ops = 0`, `M_alloc = 0 B`, `S_max ≤ 4096 B`, `T_eval ≤ 10.00 ms`, `τ_override ≤ 11.99 ms`, and `T_total = 14.51 ms ≤ 16.50 ms (1.99 ms slack; internal layer v1.4.7-EXEC / worker 691f041 remains distinct from frozen v1.3.1-exec core)`) across their respective measurement envelopes rather than summing them sequentially, and distinguishes failure/gap concepts including *Approval-to-Commit Drift*, the *Regeneration Gap*, and check-to-act (*TOCTOU*) exposure alongside `ARC-SPEC-2026-BIND-01 (REV-11)` and `ADR-010`. Those runtime bounds and specifications belong to their canonical surfaces and are not transferred to external repositories by observation alone.
 
-Within `EXTERNAL_CONTRIBUTIONS.md`, pull requests, bug reports, technical reviews, and publicly acknowledged boundary checks on external repositories are recorded as point-in-time observations outside the `A-77-DELTA-SHIELD-LOCKED` release manifest. This document clarifies how those boundary checks differ in method and epistemic standing from legacy compliance audits.
+Edits to `EXTERNAL_CONTRIBUTIONS.md` should also follow the non-normative **Constraint-First, Syntax-Second** posture recorded in `TERMINOLOGY_CROSSWALK.md`, keeping proof-kernel checks, compiler/test gates, and runtime/hardware mechanisms distinct. Within `EXTERNAL_CONTRIBUTIONS.md`, pull requests, bug reports, technical reviews, and publicly acknowledged boundary checks on external repositories are recorded as point-in-time observations outside the `A-77-DELTA-SHIELD-LOCKED` release manifest. This document clarifies how those boundary checks differ in method and epistemic standing from legacy compliance audits.
 
 ---
 
@@ -43,9 +44,9 @@ Legacy audit models answer a different question from structural boundary checks:
 
 Boundary checks do not themselves constitute formal verification; rather, they record point-in-time structural mappings of where documented claims, proof artifacts, and open assumptions meet:
 
-* **Structural Artifacts Over Behavioral Compliance:** Instead of evaluating human behavior during an inspection window, boundary checks record what an artifact's own structure, proofs, or CI/build outputs report—such as axiom dependencies, proof placeholders (`sorry` in Lean or `Admitted` in Coq), or carried hypotheses—without treating a point-in-time note as an independent re-proof by Arcstone.
-* **No Claimed Normative Authority:** Rather than exercising institutional power, issuing grades, or claiming jurisdiction over external projects, a boundary check maps a repository's stated scope against observable seams, separating implementation refinement (`I ⊑ S`) from unformalized prose or open semantic/real-world adequacy (`S ≈ R`).
-* **Boundary Cartography Over Checklist Sign-Off:** Instead of administrative box-checking, the check identifies where a repository's documented claims or formal scope end and where open assumptions or unverified external conditions begin. *(Note: Where an Arcstone artifact identifier includes the word "Audit," such as a formal refinement receipt or a DAE record, it names a scoped artifact receipt or non-normative record rather than the legacy behavioral-audit model contrasted above.)*
+- **Structural Artifacts Over Behavioral Compliance:** Instead of evaluating human behavior during an inspection window, boundary checks record what an artifact's own structure, proofs, or CI/build outputs report—such as axiom dependencies, proof placeholders (`sorry` in Lean or `Admitted` in Coq), or carried hypotheses—without treating a point-in-time note as an independent re-proof by Arcstone.
+- **No Claimed Normative Authority:** Rather than exercising institutional power, issuing grades, or claiming jurisdiction over external projects, a boundary check maps a repository's stated scope against observable seams, separating implementation refinement (`I ⊑ S`) from unformalized prose or open semantic/real-world adequacy (`S ≈ R`).
+- **Boundary Cartography Over Checklist Sign-Off:** Instead of administrative box-checking, the check identifies where a repository's documented claims or formal scope end and where open assumptions or unverified external conditions begin. *(Note: Where an Arcstone artifact identifier includes the word "Audit," such as a formal refinement receipt or a DAE record, it names a scoped artifact receipt or non-normative record rather than the legacy behavioral-audit model contrasted above.)*
 
 ---
 
@@ -70,4 +71,4 @@ Any external AI model or automated tool reviewing this brief or assisting with e
 1. **No Canonical Inheritance:** Recording or analyzing external pull requests, issues, or publicly acknowledged boundary checks does not confer Arcstone proof standing (`Print Assumptions == ∅` over pinned Arcstone crates), refinement-harness standing (`Rust_Impl ⊑ Coq_Spec` over pinned crates), canonical conformance under `A-77-DELTA-SHIELD-LOCKED`, `arcstone-spec-epistemic-01`, or `ARC-ERR-2026-001`, nor does it alter the standing of the external repository.
 2. **No Proof Oracle or Co-Auditor Claim:** External AI models (including `@grok` or other LLMs) serve strictly as non-normative review and probing instruments and must never be presented as proof oracles, co-auditors, or independent verification authorities.
 3. **Point-in-Time & Append-Only Integrity:** Upstream theorem counts, module tallies, hashes, CI results, and repository states reflect point-in-time observations and remain unverified by Arcstone unless independent verification is explicitly documented. Updates or clarifications are appended rather than silently rewriting prior records.
-4. **Exact Notation & Scope Discipline:** Keep `I ⊑ S` (and `Rust_Impl ⊑ Coq_Spec`) distinct from semantic/real-world adequacy (`S ≈ R`), keep edits scoped to the requested target without inflating claims, and do not add private repository URLs to external-facing documentation.
+4. **Exact Notation, Evidence Tags & Scope Discipline:** Keep `I ⊑ S` (and `Rust_Impl ⊑ Coq_Spec`) distinct from semantic/real-world adequacy (`S ≈ R`), tag findings in `EXTERNAL_CONTRIBUTIONS.md` by verification method (type check, static analysis, test, proof check, runtime/hardware measurement, or manual review), scope, result, and open assumptions (including `sorry`, `Admitted`, or axiom checks where applicable), keep edits scoped to the requested target without inflating claims, and do not add private repository URLs to external-facing documentation.
