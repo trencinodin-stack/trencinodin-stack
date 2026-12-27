@@ -29,9 +29,6 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.23069559"
     description: "Master Errata Overlay (ARC-ERR-2026-001)"
-  - type: other
-    value: "A-77-DELTA-SHIELD-LOCKED"
-    description: "Master Architectural Anchor"
 references:
   - type: article
     title: "Downstream of Infinity: Why P ≠ NP Isn't the Bottleneck Blocking Safe AI"
