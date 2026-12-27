@@ -40,7 +40,7 @@ In plain terms, this profile indexes specifications, formal proofs, and `#![no_s
 
 * **Execution Engine (Path A):** [`arcstone-continuity-core`](https://github.com/trencinodin-stack/arcstone-continuity-core) — Zero-allocation, `#![no_std]` Rust deterministic reference predicate (`v1.3.1-exec`).
 
-* **Agent Integration Surfaces (MCP Registry):** [`arcstone-mcp-sidecar`](https://github.com/trencinodin-stack/arcstone-mcp-sidecar) & [`arcstone-mcp-bridge`](https://github.com/trencinodin-stack/arcstone-mcp-bridge) (`v0.1.0`) — Reference execution boundary sidecar and read-only multi-domain conformance/simulation bridge published on the official Model Context Protocol (MCP) Registry ($C_{\mathrm{ops}} = 0$ on critical decision/runtime paths).
+* **Agent Integration Surfaces (Reference Artifacts):** [`arcstone-mcp-sidecar`](https://github.com/trencinodin-stack/arcstone-mcp-sidecar) & [`arcstone-mcp-bridge`](https://github.com/trencinodin-stack/arcstone-mcp-bridge) (`v0.1.0`) — Reference execution boundary sidecar and read-only multi-domain conformance/simulation bridge packaged as a frozen local reference (no live MCP Registry claim) ($C_{\mathrm{ops}} = 0$ on critical decision/runtime paths).
 
 * **Normative Contracts & Physical Membrane:** [`arcstone-triad-system`](https://github.com/trencinodin-stack/arcstone-triad-system) — UEDO v1.2 schemas, SROS2/eBPF interlocks, and Command MUX adapters (`v1.2.0-hardened`).
 
@@ -592,13 +592,13 @@ A downstream experimental realization testing whether serialized output from an 
 
 * **Status:** PINNED (`v0.1.0`) / FROZEN REFERENCE SIDECAR
 
-* **Registry Identity:** `io.github.trencinodin-stack/arcstone-mcp-sidecar@0.1.0`
+* **Provenance:** `local-ref/arcstone-mcp-sidecar@v0.1.0-freeze` (local execution-boundary reference artifact, API-key-free)
 
 * **Crate:** `arcstone-execution-boundary` (`v0.1.0`)
 
 * **Role:** Downstream reference execution boundary integration for the Arcstone Security Stack
 
-A downstream reference sidecar published on the official Model Context Protocol (MCP) Registry, enforcing boundary invariants ($I_1\text{–}I_3$) between untrusted action producers and protected side effects via single-use claims.
+A downstream reference sidecar packaged as a frozen local reference (no live MCP Registry claim), enforcing boundary invariants ($I_1\text{–}I_3$) between untrusted action producers and protected side effects via single-use claims.
 
 ### 13. Arcstone MCP Bridge
 
@@ -606,13 +606,13 @@ A downstream reference sidecar published on the official Model Context Protocol 
 
 * **Status:** PINNED (`v0.1.0`) / FROZEN READ-ONLY BRIDGE
 
-* **Registry Identity:** `io.github.trencinodin-stack/arcstone-mcp-bridge@0.1.0`
+* **Provenance:** `local-ref/arcstone-mcp-bridge@cb252ea` (frozen reference bridge, `digital_assets.yaml`)
 
 * **Specification:** `ARC-SPEC-2026-MCP-01` | **Anchor:** `A-77-DELTA-SHIELD-LOCKED`
 
 * **Role:** Read-only conformance, sandbox-simulation, and diligence MCP server
 
-A read-only MCP server published on the official Model Context Protocol (MCP) Registry, enabling autonomous agents to run read-only conformance checks, declarative domain profile simulations (`banking_treasury.yaml`, `energy_grid.yaml`, `clinical_actuation.yaml`, `digital_assets.yaml`), and receipt verification without mutating external state.
+A read-only MCP server packaged as a frozen local reference (no live MCP Registry claim), enabling autonomous agents to run read-only conformance checks, declarative domain profile simulations (`banking_treasury.yaml`, `energy_grid.yaml`, `clinical_actuation.yaml`, `digital_assets.yaml`), and receipt verification without mutating external state.
 
 ### 14. Arcstone Adaptive Producer Lab
 
