@@ -208,7 +208,7 @@ Companion volume to *INFORMATION PHYSICS*, this technical monograph establishes 
 
 * **SWaP Tax Elimination:** Silicon reclamation in high-assurance edge/avionics via software invariant matrix locks.
 
-* **Sovereign Treasury Sweeps:** Programmatic cash-management invariants (`FIN-NAV-01`).
+* **Sovereign Treasury Sweeps:** Programmatic cash-management invariants.
 
 * **Thermodynamic Decoupling:** The Inverted Substrate Paradigm for off-planet exergy scaling.
 
