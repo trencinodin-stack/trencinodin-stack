@@ -1,7 +1,7 @@
 ﻿# Arcstone Research — Substack Index (`founderarcstoneos.substack.com`)
 
 > **Master Anchor:** `A-77-DELTA-SHIELD-LOCKED` · **Canonical Publication:** [founderarcstoneos.substack.com](https://founderarcstoneos.substack.com/) · **Profile Root:** [`README.md`](./README.md)  
-> **Coverage:** 155 Published Posts (February 15, 2026 – December 27, 2026) · **Scope:** Non-normative expository, architectural, and synthesis essays supporting the Arcstone Computational Spine (ACS). Posts act as a point-in-time record ("rear-view mirror") of framing around publication dates and do not override pinned repository manifests, [`TERMINOLOGY_CROSSWALK.md`](./TERMINOLOGY_CROSSWALK.md), or [`EXTERNAL_CONTRIBUTIONS.md`](./EXTERNAL_CONTRIBUTIONS.md) (external boundary threads are tracked separately under `METHODOLOGY_BOUNDARY_CHECKS.md`). Links and dates are maintained alongside the canonical `posts.csv` export (138 prior rows; `type = newsletter`, `is_published = True`, plus December 2026 publications).
+> **Coverage:** 156 Published Posts (February 15, 2026 – December 28, 2026) · **Scope:** Non-normative expository, architectural, and synthesis essays supporting the Arcstone Computational Spine (ACS). Posts act as a point-in-time record ("rear-view mirror") of framing around publication dates and do not override pinned repository manifests, [`TERMINOLOGY_CROSSWALK.md`](./TERMINOLOGY_CROSSWALK.md), or [`EXTERNAL_CONTRIBUTIONS.md`](./EXTERNAL_CONTRIBUTIONS.md) (external boundary threads are tracked separately under `METHODOLOGY_BOUNDARY_CHECKS.md`). Links and dates are maintained alongside the canonical `posts.csv` export (138 prior rows; `type = newsletter`, `is_published = True`, plus December 2026 publications).
 
 ---
 
@@ -76,9 +76,10 @@
 
 ---
 
-## 📚 Complete Chronological Archive (155 Published Posts)
+## 📚 Complete Chronological Archive (156 Published Posts)
 
-### December 2026 (17 Posts)
+### December 2026 (18 Posts)
+- **2026-12-28** — [The Verification Bottleneck: Why Cheap AI Code May Create a New Trust Industry](https://founderarcstoneos.substack.com/p/the-verification-bottleneck-why-cheap) *(DISCOVERY commentary — non-normative; COI disclosed for Arcstone Adaptive Science Systems, Inc.; no audit or certification)*
 - **2026-12-27** — [The 50-Year Org Chart: What Happens When AI and Formal Verification Reprice Corporate Bureaucracy](https://founderarcstoneos.substack.com/p/the-50-year-org-chart-what-happens)
 - **2026-12-27** — [The $2.8 Million Engineering Department a Lean Team Can Now Challenge](https://founderarcstoneos.substack.com/p/the-28-million-engineering-department)
 - **2026-12-11** — [The Commitment–Correction Gap: A Unified Architecture for Bounded AI & Sovereign Substrate Governance](https://founderarcstoneos.substack.com/p/the-commitmentcorrection-gap-a-unified)
