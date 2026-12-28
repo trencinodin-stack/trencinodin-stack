@@ -409,7 +409,7 @@ Arcstone's public research footprint spans 16 public repositories (this profile 
 | `specification-genesis-boundary` | `v0.1.0` | Coq 8.18.0 (`Print Assumptions == ∅`) | Pinned / Canonical |
 | `arcstone-spec-epistemic-01` | `v1.3.1-LOCKED` | Normative specification | Pinned / Canonical |
 | `arcstone-triad-system` | `v1.2.0-hardened` | Schemas & interlocks | Pinned / Canonical |
-| `arcstone-continuity-core` | `v1.3.1-exec` | `#![no_std]` predicate; refinement in harness | Pinned / Canonical (Frozen) |
+| `arcstone-continuity-core` | `v1.3.1-exec` | `#![no_std]` predicate; refinement in harness | Pinned / Canonical (Frozen; supersedes `v1.3.0-exec` @ `5c05b0a`) |
 | `domain-projection-spec` | `v0.1.0` | Coq 8.18.0 (`Print Assumptions == ∅`) + `#![no_std]` | Pinned / Canonical |
 | `arcstone-treasury-bind` | `v0.1.0` | `#![no_std]` crate + race/TOCTOU tests | Pinned / Canonical |
 | `arcstone-refinement-harness` | `v0.1.0` | Charon/Aeneas/Coq ($\mathrm{Rust\_Impl} \sqsubseteq \mathrm{Coq\_Spec}$) | Pinned / Canonical |
