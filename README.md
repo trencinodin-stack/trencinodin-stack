@@ -198,7 +198,7 @@ Companion volume to *INFORMATION PHYSICS*, this technical monograph establishes 
 
 * **Kindle ASIN:** B0H275L5JJ
 
-* **Primary Master DOI (Zenodo):** [10.5281/zenodo.23371581](https://doi.org/10.5281/zenodo.23371581) *(shared academic/realization suite record)*
+* **Primary Master DOI (Zenodo):** [10.5281/zenodo.23371581](https://doi.org/10.5281/zenodo.23371581) *(shared academic/realization suite cross-reference — DAE Master Academic Suite, Oct 14, 2026; monograph published Oct 18, 2026)*
 
 * **Master Attestation Anchor:** `A-77-DELTA-SHIELD-LOCKED`
 
@@ -225,7 +225,7 @@ Companion volume to *INFORMATION PHYSICS*, this technical monograph establishes 
     "isbn_13": "979-8163437092",
     "kindle_asin": "B0H275L5JJ",
     "paperback_asin": "B0HNHF3QGV",
-    "zenodo_doi": "10.5281/zenodo.23371581",
+    "cross_referenced_zenodo_suite_doi": "10.5281/zenodo.23371581",
     "sha256": "1fa739fdd774a7a89ccc148a3fa115315c3ceead4a4ffa91ae735defb55d8abd"
   }
 }
