@@ -1,13 +1,14 @@
 ﻿# Arcstone Research — Substack Index (`founderarcstoneos.substack.com`)
 
 > **Master Anchor:** `A-77-DELTA-SHIELD-LOCKED` · **Canonical Publication:** [founderarcstoneos.substack.com](https://founderarcstoneos.substack.com/) · **Profile Root:** [`README.md`](./README.md)  
-> **Coverage:** 153 Published Posts (February 15, 2026 – December 11, 2026) · **Scope:** Non-normative expository, architectural, and synthesis essays supporting the Arcstone Computational Spine (ACS). Posts act as a point-in-time record ("rear-view mirror") of framing around publication dates and do not override pinned repository manifests, [`TERMINOLOGY_CROSSWALK.md`](./TERMINOLOGY_CROSSWALK.md), or [`EXTERNAL_CONTRIBUTIONS.md`](./EXTERNAL_CONTRIBUTIONS.md) (external boundary threads are tracked separately under `METHODOLOGY_BOUNDARY_CHECKS.md`). Links and dates are maintained alongside the canonical `posts.csv` export (138 prior rows; `type = newsletter`, `is_published = True`, plus December 2026 publications).
+> **Coverage:** 154 Published Posts (February 15, 2026 – December 27, 2026) · **Scope:** Non-normative expository, architectural, and synthesis essays supporting the Arcstone Computational Spine (ACS). Posts act as a point-in-time record ("rear-view mirror") of framing around publication dates and do not override pinned repository manifests, [`TERMINOLOGY_CROSSWALK.md`](./TERMINOLOGY_CROSSWALK.md), or [`EXTERNAL_CONTRIBUTIONS.md`](./EXTERNAL_CONTRIBUTIONS.md) (external boundary threads are tracked separately under `METHODOLOGY_BOUNDARY_CHECKS.md`). Links and dates are maintained alongside the canonical `posts.csv` export (138 prior rows; `type = newsletter`, `is_published = True`, plus December 2026 publications).
 
 ---
 
 ## 🧭 Curated Reading Tracks
 
 ### Track 1: Start Here — Executive Overviews & Core Thesis
+- **2026-12-27** — [The $2.8 Million Engineering Department a Lean Team Can Now Challenge](https://founderarcstoneos.substack.com/p/the-28-million-engineering-department) *(Non-normative economic & architectural commentary examining a modeled 9-discipline specialist org at ~$2.83M/yr cash burn vs. AI drafting, deterministic verification airlocks, and verification-cost inversion; anchored to `A-77-DELTA-SHIELD-LOCKED` · `ARC-ERR-2026-001` provenance pointer only; modeled cash-salary estimates exclude equity and are not audited payroll, financial advice, or formal proof certification)*
 - **2026-12-11** — [The Commitment–Correction Gap: A Unified Architecture for Bounded AI & Sovereign Substrate Governance](https://founderarcstoneos.substack.com/p/the-commitmentcorrection-gap-a-unified) *(Non-normative conceptual synthesis uniting five works across a vertical stack around the stylized timing heuristic C = [ve · (τd + τa + τh)] / B, examining exposure accumulation velocity ve, detection latency τd, authority latency τa, enforcement latency τh, and loss-absorption capacity B, five boundary design patterns, and bounded execution under uncertainty; conceptual heuristic only, not a formal proof, forecast, legal or financial advice, or guarantee)*
 - **2026-12-10** — [The Boundary Cycle: Why Recessions Are Epistemic Shocks and Depressions Are Authority Vacuums](https://founderarcstoneos.substack.com/p/the-boundary-cycle-why-recessions) *(Non-normative expository commentary extending the I–S–R boundary lens into macroeconomic business cycles and an illustrative reading of NBER contractions, distinguishing recessions as epistemic shocks and contested standing from authority vacuums, and examining potential AI cycle compression)*
 - **2026-12-10** — [Why Seeing the Drift Isn’t Enough: Boundaries, Leverage, and the Surplus Split](https://founderarcstoneos.substack.com/p/why-seeing-the-drift-isnt-enough) *(Essay 3 in the series — Non-normative expository essay examining I–S–R topology under cheap generation, shared-loss vs. split-surplus incentives, verifiable receipts and deterministic gates vs. institutional permission and bargaining power, and friction around authority to say no, cost of keeping score, and asymmetric clocks)*
@@ -74,9 +75,10 @@
 
 ---
 
-## 📚 Complete Chronological Archive (153 Published Posts)
+## 📚 Complete Chronological Archive (154 Published Posts)
 
-### December 2026 (15 Posts)
+### December 2026 (16 Posts)
+- **2026-12-27** — [The $2.8 Million Engineering Department a Lean Team Can Now Challenge](https://founderarcstoneos.substack.com/p/the-28-million-engineering-department)
 - **2026-12-11** — [The Commitment–Correction Gap: A Unified Architecture for Bounded AI & Sovereign Substrate Governance](https://founderarcstoneos.substack.com/p/the-commitmentcorrection-gap-a-unified)
 - **2026-12-11** — [The AI Compression: When Compliance Outruns Reality](https://founderarcstoneos.substack.com/p/the-ai-compression-when-compliance)
 - **2026-12-10** — [The Boundary Cycle: Why Recessions Are Epistemic Shocks and Depressions Are Authority Vacuums](https://founderarcstoneos.substack.com/p/the-boundary-cycle-why-recessions)
