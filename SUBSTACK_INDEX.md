@@ -1,4 +1,4 @@
-﻿# Arcstone Research — Substack Index (`founderarcstoneos.substack.com`)
+# Arcstone Research — Substack Index (`founderarcstoneos.substack.com`)
 
 > **Master Anchor:** `A-77-DELTA-SHIELD-LOCKED` · **Canonical Publication:** [founderarcstoneos.substack.com](https://founderarcstoneos.substack.com/) · **Profile Root:** [`README.md`](./README.md)  
 > **Coverage:** 156 Published Posts (February 15, 2026 – December 28, 2026) · **Scope:** Non-normative expository, architectural, and synthesis essays supporting the Arcstone Computational Spine (ACS). Posts act as a point-in-time record ("rear-view mirror") of framing around publication dates and do not override pinned repository manifests, [`TERMINOLOGY_CROSSWALK.md`](./TERMINOLOGY_CROSSWALK.md), or [`EXTERNAL_CONTRIBUTIONS.md`](./EXTERNAL_CONTRIBUTIONS.md) (external boundary threads are tracked separately under `METHODOLOGY_BOUNDARY_CHECKS.md`). Links and dates are maintained alongside the canonical `posts.csv` export (138 prior rows; `type = newsletter`, `is_published = True`, plus December 2026 publications).
@@ -63,7 +63,7 @@
 - **2026-10-23 to 2026-10-25** — *14-Part Architectural Postmortem Series* (See October 2026 in the chronological archive below for all 14 failure-mode postmortems)
 
 ### Track 6: The 10-Part Formal Baseline Series (September 10, 2026)
-1. [Essay 01: The Fragility of Modern Compute.](https://founderarcstoneos.substack.com/p/essay-01-the-fragility-of-modern)
+1. [Essay 01: The Fragility of Modern Compute](https://founderarcstoneos.substack.com/p/essay-01-the-fragility-of-modern)
 2. [Essay 02: Admissibility vs. Permissibility](https://founderarcstoneos.substack.com/p/essay-02-admissibility-vs-permissibility)
 3. [Essay 03: The Fail-Closed Mandate](https://founderarcstoneos.substack.com/p/essay-03-the-fail-closed-mandate)
 4. [Essay 04: Deterministic Runtime Wrappers](https://founderarcstoneos.substack.com/p/essay-04-deterministic-runtime-wrappers)
@@ -197,7 +197,7 @@
 - **2026-09-28** — [The Unhurried Sovereign: Why Machine-Native Authority Liberates Human Intent](https://founderarcstoneos.substack.com/p/the-unhurried-sovereign-why-machine)
 - **2026-09-27** — [Autonomous Knowledge Graph Injection: Engineering the Machine-Native Frontier](https://founderarcstoneos.substack.com/p/autonomous-knowledge-graph-injection)
 - **2026-09-10** — [The Inverted Substrate: Why the Next Industrial Epoch Belongs to Space-Native Infrastructure](https://founderarcstoneos.substack.com/p/the-inverted-substrate-why-the-next)
-- **2026-09-10** — [Essay 01: The Fragility of Modern Compute.](https://founderarcstoneos.substack.com/p/essay-01-the-fragility-of-modern)
+- **2026-09-10** — [Essay 01: The Fragility of Modern Compute](https://founderarcstoneos.substack.com/p/essay-01-the-fragility-of-modern)
 - **2026-09-10** — [Essay 02: Admissibility vs. Permissibility](https://founderarcstoneos.substack.com/p/essay-02-admissibility-vs-permissibility)
 - **2026-09-10** — [Essay 03: The Fail-Closed Mandate](https://founderarcstoneos.substack.com/p/essay-03-the-fail-closed-mandate)
 - **2026-09-10** — [Essay 04: Deterministic Runtime Wrappers](https://founderarcstoneos.substack.com/p/essay-04-deterministic-runtime-wrappers)

@@ -387,7 +387,7 @@ Pinned canonical repositories and runtimes across `trencinodin-stack` reference 
 | Target Domain | Attestation / Verification Event | Canonical Record Link | Reference / Digest |
 | ----- | ----- | ----- | ----- |
 | **Repository Attestation Record** | `arcstone-continuity-core` Verification Binding | [`EPISTEMIC_RECORD.md`](https://github.com/trencinodin-stack/arcstone-continuity-core/blob/v1.3.1-exec/EPISTEMIC_RECORD.md) | Anchor: `A-77-DELTA-SHIELD-LOCKED` |
-| **Mechanized Refinement Receipt** | Coq 8.18.0 kernel validation (`coqchk`) & forward simulation ($\mathrm{Rust\_Impl} \sqsubseteq \mathrm{Coq\_Spec}$) | [`REFINEMENT-AUDIT-2026-V1.json`](https://github.com/trencinodin-stack/arcstone-refinement-harness/blob/v0.1.0/docs/attestations/REFINEMENT-AUDIT-2026-V1.json) | SHA-256: `fcd08cc86d9802f64442ab7162abcf23678900fda692a2427902cbaf05abd3da` |
+| **Mechanized Refinement Receipt** | Coq 8.18.0 kernel validation (`coqchk`) & forward simulation ($\mathrm{Rust\_Impl} \sqsubseteq \mathrm{Coq\_Spec}$) | [`REFINEMENT-AUDIT-2026-V1.json`](https://github.com/trencinodin-stack/arcstone-refinement-harness/blob/v0.1.0/docs/attestations/REFINEMENT-AUDIT-2026-V1.json) | Commit `28ce259`; `harness_commit_sha`: `37193ad4ba66505646a349697a018b938923e8d6`; `REFINEMENT-PROOF-CHAIN-CLOSED` (artifact digests inside JSON) |
 
 ## 🗂️ Non-Normative Indexing & Independent Archival Trail
 
@@ -398,7 +398,7 @@ Pinned canonical repositories and runtimes across `trencinodin-stack` reference 
 
 ## 📁 Public Research Repositories & Domain Network
 
-Arcstone's public research footprint spans 16 public repositories (this profile repository `trencinodin-stack` plus 15 itemized repositories/web properties below), anchored by a central Layer 0 master specification and normative machine contracts.
+Arcstone's public research footprint spans 16 public repositories (this profile repository `trencinodin-stack` plus 15 itemized repositories/web properties below, `0..14`), anchored by a central Layer 0 master specification and normative machine contracts.
 
 ### Repository Status & Claim-Scope Overview
 
