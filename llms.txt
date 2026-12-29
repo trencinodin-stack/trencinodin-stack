@@ -2,6 +2,9 @@
 
 > Profile and ecosystem index for Jesse Tuohy (@trencinodin-stack) and the Arcstone Computational Spine (ACS), documenting claim boundaries, canonical references, essays, citations, and external contributions.
 
+> Non-normative routing index only; confers zero proof, audit, or canonical conformance standing.
+
+
 ## Repository Files
 
 - [llms.txt](./llms.txt): Machine-readable ecosystem map and index pointers for LLM and automated ingestion.
@@ -18,4 +21,4 @@
 
 - [admissibilityscience.com](https://admissibilityscience.com): Canonical web and machine-ingestion root.
 - [paradigm.admissibilityscience.com](https://paradigm.admissibilityscience.com): Domain Projection Paradigm edge specification surface.
-- [arcstoneos.com](https://www.arcstoneos.com/): Runtime boundary reference surface (anchored to A-77-DELTA-SHIELD-LOCKED; errata ARC-ERR-2026-001).
+- [arcstoneos.com](https://arcstoneos.com/): Runtime boundary reference surface (anchored to A-77-DELTA-SHIELD-LOCKED; errata ARC-ERR-2026-001).

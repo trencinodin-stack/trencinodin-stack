@@ -30,8 +30,12 @@ identifiers:
     value: "10.5281/zenodo.23069559"
     description: "Master Errata Overlay (ARC-ERR-2026-001)"
 references:
+  - type: generic
+    title: "Master Errata Overlay (ARC-ERR-2026-001)"
+    doi: "10.5281/zenodo.23069559"
+    notes: "Canonical errata anchor; Baseline: A-77-DELTA-SHIELD-LOCKED"
   - type: article
-    title: "Downstream of Infinity: Why P ≠ NP Isn't the Bottleneck Blocking Safe AI"
+    title: "Downstream of Infinity: Why P != NP Isn't the Bottleneck Blocking Safe AI"
     authors:
       - family-names: "Tuohy"
         given-names: "Jesse"
@@ -67,7 +71,7 @@ references:
     url: "https://founderarcstoneos.substack.com/p/the-four-quadrants-of-machine-authority"
     notes: "Non-normative commentary; Baseline: A-77-DELTA-SHIELD-LOCKED"
   - type: article
-    title: "Existence ≠ Permission: An Execution-Boundary Architecture for Autonomous AI"
+    title: "Existence != Permission: An Execution-Boundary Architecture for Autonomous AI"
     authors:
       - family-names: "Tuohy"
         given-names: "Jesse"
