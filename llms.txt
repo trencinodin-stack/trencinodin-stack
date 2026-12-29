@@ -1,9 +1,8 @@
-# trencinodin-stack Ecosystem Map
+﻿# trencinodin-stack Ecosystem Map
 
 > Profile and ecosystem index for Jesse Tuohy (@trencinodin-stack) and the Arcstone Computational Spine (ACS), documenting claim boundaries, canonical references, essays, citations, and external contributions.
 
 > Non-normative routing index only; confers zero proof, audit, or canonical conformance standing.
-
 
 ## Repository Files
 
@@ -12,7 +11,8 @@
 - [AGENTS.md](./AGENTS.md): Repository instructions and operating constraints for AI agents and automated auditors.
 - [EXTERNAL_CONTRIBUTIONS.md](./EXTERNAL_CONTRIBUTIONS.md) ([raw](https://raw.githubusercontent.com/trencinodin-stack/trencinodin-stack/main/EXTERNAL_CONTRIBUTIONS.md)): Point-in-time log of external PRs, bug reports, and technical reviews outside the canonical release manifest.
 - [docs/METHODOLOGY_BOUNDARY_CHECKS.md](./docs/METHODOLOGY_BOUNDARY_CHECKS.md): Non-normative methodological note contrasting point-in-time boundary checks with legacy audits.
-- [SUBSTACK_INDEX.md](./SUBSTACK_INDEX.md): Index of Substack essays associated with the profile (personal commentary; non-normative, not a specification or proof claim).
+- [SUBSTACK_INDEX.md](./SUBSTACK_INDEX.md) ([raw](https://raw.githubusercontent.com/trencinodin-stack/trencinodin-stack/main/SUBSTACK_INDEX.md)): Index of Substack essays associated with the profile (personal commentary; non-normative, not a specification or proof claim).
+- [docs/Substack_Essays/MANIFEST.json](./docs/Substack_Essays/MANIFEST.json) ([raw](https://raw.githubusercontent.com/trencinodin-stack/trencinodin-stack/main/docs/Substack_Essays/MANIFEST.json)): Zero-JS UTF-8 Markdown mirror and JSON catalog for all 156 published Substack essays under `docs/Substack_Essays/<slug>.md` (non-normative personal commentary outside `A-77-DELTA-SHIELD-LOCKED` proof scope).
 - [TERMINOLOGY_CROSSWALK.md](./TERMINOLOGY_CROSSWALK.md) ([raw](https://raw.githubusercontent.com/trencinodin-stack/trencinodin-stack/main/TERMINOLOGY_CROSSWALK.md)): Non-normative vocabulary crosswalk and semantic/operational orientation index (analogues only; does not confer proof standing, runtime guarantees, or claim equivalence).
 - [CITATION.cff](./CITATION.cff): Citation metadata in CFF format.
 - [CITATIONS.bib](./CITATIONS.bib): BibTeX citation entries.
