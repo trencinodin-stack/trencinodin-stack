@@ -225,8 +225,7 @@ Companion volume to *INFORMATION PHYSICS*, this technical monograph establishes 
     "isbn_13": "979-8163437092",
     "kindle_asin": "B0H275L5JJ",
     "paperback_asin": "B0HNHF3QGV",
-    "cross_referenced_zenodo_suite_doi": "10.5281/zenodo.23371581",
-    "sha256": "1fa739fdd774a7a89ccc148a3fa115315c3ceead4a4ffa91ae735defb55d8abd"
+    "cross_referenced_zenodo_suite_doi": "10.5281/zenodo.23371581"
   }
 }
 ```
@@ -271,23 +270,9 @@ Synthesizes *Information Physics* (thermodynamic bounds), *Sovereign Substrate E
     "specification_ref": "ARC-PUB-2026-DSG-BOOK3",
     "zenodo_primary_doi": "10.5281/zenodo.23525986",
     "zenodo_errata_doi": "10.5281/zenodo.23069559",
-    "sha256": "f75c4bd7a1182228a0b5725a193dd2ed392d64f5e516eab3bab4aa85f845896c",
     "posix_dominance_chain": [40, 32, 30, 12, 10, 0]
   }
 }
-```
-
-#### Manuscript Checksum Verification
-
-```bash
-# Volume 1 Verification (expected SHA-256 to be added upon local PDF release publication)
-sha256sum Information_Physics_KDP_24_Finalv.pdf
-
-# Volume 2 Verification (expected sha256: 1fa739fdd774a7a89ccc148a3fa115315c3ceead4a4ffa91ae735defb55d8abd)
-sha256sum "SOVEREIGN SUBSTRATE ECONOMICS_ Full Book Manuscript (V1).pdf"
-
-# Volume 3 Verification (expected sha256: f75c4bd7a1182228a0b5725a193dd2ed392d64f5e516eab3bab4aa85f845896c)
-sha256sum "Deterministic Substrate Governance Final.pdf"
 ```
 
 ## 🎓 Master Academic Suite & Realization Engine
