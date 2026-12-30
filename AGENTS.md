@@ -16,3 +16,6 @@
 - Keep `SUBSTACK_INDEX.md` synchronized with published essays and avoid stale counts in summary surfaces.
 - Anchor canonical claims to `A-77-DELTA-SHIELD-LOCKED` and `ARC-ERR-2026-001`; do not promote internal working baselines (such as `v1.4.7-EXEC`—an out-of-scope internal draft label with no public release standing—or unverified captures) into canonical conformance claims.
 - Precedence on conflict: pinned repository manifests win for technical claims; README.md is for topology orientation; SUBSTACK_INDEX.md and EXTERNAL_CONTRIBUTIONS.md remain point-in-time or non-normative.
+- Enforce zero fenced code blocks in core and companion docs; prefer compact tables or ASCII pipe-delimited metadata.
+- Keep internal scheduling yield `10 (FREEZE)` outside the lattice image `Im(Φ)` (`0, 12, 30, 32, 40`).
+- Cross-check pinned tags against `README.md` (`arcstone-continuity-core@v1.3.1-exec`, `arcstone-spec-epistemic-01@v1.3.1-LOCKED`).

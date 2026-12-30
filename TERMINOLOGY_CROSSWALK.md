@@ -4,7 +4,7 @@
 
 ## 1. Origin & Why This Crosswalk Exists
 
-> **Triage & Demotion Note (2026-12-30):** Primary operational labels favor *PEP / reference monitor*, *offline `coqchk`*, and *TOCTOU / Approval-to-Commit Drift* (with *Regeneration Gap* as a secondary alias). Non-normative framing and personas�*Principal Invariant Architect (PIA)*, *Cross-Domain Pattern Isomorphism*, *Constraint-First, Syntax-Second*, and *Inverse Specification*�are quarantined to orientation/drafting roles and confer no proof or runtime standing.
+> **Triage & Demotion Note (2026-12-30):** Primary operational labels favor *PEP / reference monitor*, *offline `coqchk`*, and *TOCTOU / Approval-to-Commit Drift* (with *Regeneration Gap* as a secondary alias). Non-normative framing and personas — *Principal Invariant Architect (PIA)*, *Cross-Domain Pattern Isomorphism*, *Constraint-First, Syntax-Second*, and *Inverse Specification* — are quarantined to orientation/drafting roles and confer no proof or runtime standing.
 
 The Arcstone ecosystem—spanning Coq specifications (scoped to pinned proof-backed artifacts such as `specification-genesis-boundary` and `domain-projection-spec`), `#![no_std]` Rust execution boundaries (such as `arcstone-continuity-core`), machine-first provenance contracts, and Principal Invariant Architect (PIA) framing referenced in Zenodo documents and social-media titles—was not built by adapting an existing academic textbook or enterprise vendor playbook. Instead, it was constructed from first principles by an autodidactic builder who learned formal methods, runtime verification, and boundary engineering inductively while auditing live systems and designing the stack from scratch.
 
