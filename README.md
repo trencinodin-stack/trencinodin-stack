@@ -1,5 +1,7 @@
 > ### ⚙️ ARCSTONE COMPUTATIONAL SPINE (ACS) — Machine-First Protocol Notice
 >
+> *Reconciled to baseline: 2026-12-30 (matches `METHODOLOGY_BOUNDARY_CHECKS.md` post-merge posture; Layer-0 bounds apply to pinned reference artifacts, while Phase 8 / ADR-010 / `REV19` timing budgets are isolated below and `arcstone-airlock-blueprint` edge-pruning notes reflect intentional surface splits).*
+>
 > **Arcstone Adaptive Science Systems, Inc.** — Specification-led, deterministic execution-boundary architecture for autonomous agents and cyber-physical actuators. *(Founder bio, monographs, and repository index follow below.)*
 >
 > * **Core Safety Invariant ($I_1$):** $D(a) = \mathrm{DENY} \Rightarrow \Delta_{\mathrm{external}}(a) = 0$ · **Critical Decision-Path Bounds:** $C_{\mathrm{ops}} = 0$ · $S_{\max} \le 4096\text{ B}$ · $\tau_{\mathrm{override}} \le 11.99\text{ ms}$
