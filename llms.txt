@@ -1,8 +1,8 @@
-﻿# trencinodin-stack Ecosystem Map
+# trencinodin-stack Ecosystem Map
 
 > Profile and ecosystem index for Jesse Tuohy (@trencinodin-stack) and the Arcstone Computational Spine (ACS), documenting claim boundaries, canonical references, essays, citations, and external contributions.
 
-> Non-normative routing index only; confers zero proof, audit, or canonical conformance standing.
+> Standing: Non-normative routing index only; confers zero proof, audit, or canonical conformance standing.
 
 ## Repository Files
 
