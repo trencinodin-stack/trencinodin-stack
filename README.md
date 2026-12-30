@@ -70,9 +70,9 @@ Autonomous systems deployed across high-consequence substrates frequently experi
 
 * **Canonical Edge Root:** [paradigm.admissibilityscience.com](https://paradigm.admissibilityscience.com) (Machine-Readable `/machinefirst.txt`, `/llms.txt` & `/AGENTS.md`)
 
-* **Primary Master DOI (Zenodo):** [10.5281/zenodo.24041851](https://doi.org/10.5281/zenodo.24041851) *(shared Zenodo record with `ARC-MONO-2026-REFINEMENT-01`)*
+* **Primary Master DOI (Zenodo):** [10.5281/zenodo.24041851](https://doi.org/10.5281/zenodo.24041851)
 
-* **Primary Suite Record:** [10.5281/zenodo.22665852](https://doi.org/10.5281/zenodo.22665852) *(shared primary suite record across Layer 0/Volume 1 and suite references)*
+* **Primary Suite Record:** [10.5281/zenodo.22665852](https://doi.org/10.5281/zenodo.22665852)
 
 * **Verification Harness:** [`domain-projection-spec`](https://github.com/trencinodin-stack/domain-projection-spec)
 
@@ -92,9 +92,9 @@ Formalizes the mathematical, microarchitectural, and operational bounds decoupli
 
 * **Primary Version DOI (Zenodo):** [10.5281/zenodo.23967282](https://doi.org/10.5281/zenodo.23967282)
 
-* **Primary Suite Record:** [10.5281/zenodo.22665852](https://doi.org/10.5281/zenodo.22665852) *(shared primary suite record)*
+* **Primary Suite Record:** [10.5281/zenodo.22665852](https://doi.org/10.5281/zenodo.22665852)
 
-* **Academic Suite DOI:** [10.5281/zenodo.23371581](https://doi.org/10.5281/zenodo.23371581) *(shared academic/realization suite record across Volume 2, DAE suite, and `autodidactic-credential-sovereignty`)*
+* **Academic Suite DOI:** [10.5281/zenodo.23371581](https://doi.org/10.5281/zenodo.23371581)
 
 * **Master Specification Identifier:** `ARC-PUB-2026-DAE-01`
 
@@ -114,7 +114,7 @@ The foundational technical specification establishing order-theoretic, bare-meta
 
 * **Kindle ASIN:** B0HMNDBGL1
 
-* **Primary Master DOI (Zenodo):** [10.5281/zenodo.22665852](https://doi.org/10.5281/zenodo.22665852) *(shared primary suite record)*
+* **Primary Master DOI (Zenodo):** [10.5281/zenodo.22665852](https://doi.org/10.5281/zenodo.22665852)
 
 * **Master Errata Overlay:** [10.5281/zenodo.23069559](https://doi.org/10.5281/zenodo.23069559) (`ARC-ERR-2026-001`)
 
@@ -248,11 +248,11 @@ Synthesizes *Information Physics* (thermodynamic bounds), *Sovereign Substrate E
 
 * **Document Reference:** `ARC-PUB-2026-DSG-BOOK3`
 
-* **Primary Master DOI (Zenodo):** [10.5281/zenodo.23525986](https://doi.org/10.5281/zenodo.23525986) *(shared Zenodo record with Functorial Order Dynamics)*
+* **Primary Master DOI (Zenodo):** [10.5281/zenodo.23525986](https://doi.org/10.5281/zenodo.23525986)
 
 * **Master Errata Overlay:** [10.5281/zenodo.23069559](https://doi.org/10.5281/zenodo.23069559) (`ARC-ERR-2026-001`)
 
-* **Primary Suite Record:** [10.5281/zenodo.22665852](https://doi.org/10.5281/zenodo.22665852) *(shared primary suite record)*
+* **Primary Suite Record:** [10.5281/zenodo.22665852](https://doi.org/10.5281/zenodo.22665852)
 
 * **Master Attestation Anchor:** `A-77-DELTA-SHIELD-LOCKED`
 
@@ -291,11 +291,11 @@ The Deterministic Admissibility Engineering (DAE) academic specification suite i
 
 * **Inverse Specification Monograph (Zenodo DOI):** [10.5281/zenodo.23574285](https://doi.org/10.5281/zenodo.23574285) *(4-repo scope; no re-tag)*
 
-* **Functorial Order Dynamics Monograph (Zenodo DOI):** [10.5281/zenodo.23525986](https://doi.org/10.5281/zenodo.23525986) *(shared Zenodo record with Volume 3)*
+* **Functorial Order Dynamics Monograph (Zenodo DOI):** [10.5281/zenodo.23525986](https://doi.org/10.5281/zenodo.23525986)
 
-* **Academic Realization Suite (Zenodo DOI):** [10.5281/zenodo.23371581](https://doi.org/10.5281/zenodo.23371581) (`ARC-SPEC-2026-EDU-01..09`) *(shared academic/realization suite record)*
+* **Academic Realization Suite (Zenodo DOI):** [10.5281/zenodo.23371581](https://doi.org/10.5281/zenodo.23371581) (`ARC-SPEC-2026-EDU-01..09`)
 
-* **Primary Suite Authority (Zenodo DOI):** [10.5281/zenodo.22665852](https://doi.org/10.5281/zenodo.22665852) *(shared primary suite record)*
+* **Primary Suite Authority (Zenodo DOI):** [10.5281/zenodo.22665852](https://doi.org/10.5281/zenodo.22665852)
 
 * **Capstone Synthesis Authority (Zenodo DOI):** [10.5281/zenodo.24093739](https://doi.org/10.5281/zenodo.24093739) (`ARC-CAPSTONE-2026-SYNTH-01-REV19`)
 
@@ -353,7 +353,7 @@ Pinned canonical repositories and runtimes across `trencinodin-stack` reference 
 | `ARC-SPEC-AGENT-HCE-001` | [10.5281/zenodo.23076445](https://doi.org/10.5281/zenodo.23076445) | Arcstone Systems Architecture Specification: Deterministic Deployment of an Autonomous AI Agent in a High-Consequence Environment |
 | `ARC-ANL-INJ-002` | [10.5281/zenodo.23076559](https://doi.org/10.5281/zenodo.23076559) | Prompt Injection Under the Invariant Taxonomy: Failure-Mode Analysis and Proof of Hallucination-Independent State Conservation |
 | `ARC-LIT-003` | [10.5281/zenodo.23076692](https://doi.org/10.5281/zenodo.23076692) | AI Execution Safety Literature vs. the Arcstone Invariant Substrate: Downstream Actuation Mechanics, Tier Mapping, and Citation-Tree Synthesis |
-| `ARC-MONO-2026-REFINEMENT-01` | [10.5281/zenodo.24041851](https://doi.org/10.5281/zenodo.24041851) *(shared Zenodo record with DPP)* | **The Decoupled Refinement Airlock: Preserving Zero Operational Drag ($C_{\mathrm{ops}} = 0$) in High-Assurance Systems via Downstream Mechanized Simulation** — Downstream Charon/Aeneas/Coq 8.18.0 translation-validation harness (`v0.1.0`), one-way forward simulation ($\mathrm{Rust\_Impl} \sqsubseteq \mathrm{Coq\_Spec}$), and empty-axiom kernel audit (`Print Assumptions == ∅`). |
+| `ARC-MONO-2026-REFINEMENT-01` | [10.5281/zenodo.24041851](https://doi.org/10.5281/zenodo.24041851) | **The Decoupled Refinement Airlock: Preserving Zero Operational Drag ($C_{\mathrm{ops}} = 0$) in High-Assurance Systems via Downstream Mechanized Simulation** — Downstream Charon/Aeneas/Coq 8.18.0 translation-validation harness (`v0.1.0`), one-way forward simulation ($\mathrm{Rust\_Impl} \sqsubseteq \mathrm{Coq\_Spec}$), and empty-axiom kernel audit (`Print Assumptions == ∅`). |
 
 ## 🏛️ Executive Epistemic & Execution Series (Zenodo Canonical Releases)
 
@@ -415,7 +415,7 @@ Arcstone's public research footprint spans 16 public repositories (this profile 
 
 * **Role:** Canonical Web & Machine Ingestion Edge Root for Admissibility Science
 
-* **Anchor:** `A-77-DELTA-SHIELD-LOCKED` | **DOI:** [10.5281/zenodo.22969294](https://doi.org/10.5281/zenodo.22969294) *(shared record with `ARC-PUB-2026-CORE02`)*
+* **Anchor:** `A-77-DELTA-SHIELD-LOCKED` | **DOI:** [10.5281/zenodo.22969294](https://doi.org/10.5281/zenodo.22969294)
 
 The live public surface delivering zero-allocation ($C_{\mathrm{ops}} = 0$ on critical decision paths), SSL-secured canonical specifications, Schema.org JSON-LD structured data, `/machinefirst.txt` (`v0.1.2`), `/llms.txt`, and `AGENTS.md` for real-time AI crawlers and autonomous auditors.
 
@@ -457,7 +457,7 @@ The mechanized Coq 8.18.0 formal companion backing `arcstone-machinefirst-spec` 
 
 * **Role:** Layer 0 Upstream Epistemic Network Protocol (ENP) Master Specification
 
-* **Anchor:** `A-77-DELTA-SHIELD-LOCKED` | **DOI:** [10.5281/zenodo.22665852](https://doi.org/10.5281/zenodo.22665852) *(shared primary suite record)*
+* **Anchor:** `A-77-DELTA-SHIELD-LOCKED` | **DOI:** [10.5281/zenodo.22665852](https://doi.org/10.5281/zenodo.22665852)
 
 The language-agnostic master specification layer establishing mathematical invariants ($I_1\text{–}I_3$, $N_1\text{–}N_3$), category-theoretic translation functor $\Phi : L \to E$, sub-12ms temporal override clamps ($\tau_{\mathrm{override}} \le 11.99\text{ ms}$), static memory buffer limits ($S_{\max} \le 4096\text{ B}$), and JSON schemas for the Arcstone ecosystem.
 
@@ -497,7 +497,7 @@ A lean deterministic reference implementation preserving selected execution-boun
 
 * **Governance:** ADR-008 (Phase 7 Non-Supersession), ADR-009 (Robust Continuous Invariant Certificates via Discrete Gronwall Margins), & ADR-010 (Kinematic Deadband Latch & Timing Budget Reserve)
 
-* **Anchor DOI:** [10.5281/zenodo.24041851](https://doi.org/10.5281/zenodo.24041851) *(shared Zenodo record with `ARC-MONO-2026-REFINEMENT-01`)*
+* **Anchor DOI:** [10.5281/zenodo.24041851](https://doi.org/10.5281/zenodo.24041851)
 
 * **Machine Discovery:** `/machinefirst.txt` (`v0.1.2`), `/llms.txt`, and `/AGENTS.md` (Cloudflare Pages Edge; `arcstone-airlock-blueprint` entries pruned from edge/manifest surfaces)
 
@@ -528,7 +528,7 @@ The `#[no_std]` reference implementation executing financial admission invariant
 * **Status:** PINNED (`v0.1.0`) / REFINEMENT HARNESS (offline $C_{\mathrm{ops}} > 0$ absorber)
 * **Role:** Mechanized translation validation, Charon LLBC extraction, Aeneas Coq functional emission, and forward safety simulation checks ($\mathrm{Rust\_Impl} \sqsubseteq \mathrm{Coq\_Spec}$)
 * **Monograph:** `ARC-MONO-2026-REFINEMENT-01`
-* **Anchor:** `A-77-DELTA-SHIELD-LOCKED` | **DOI:** [10.5281/zenodo.24041851](https://doi.org/10.5281/zenodo.24041851) *(shared Zenodo record with DPP)*
+* **Anchor:** `A-77-DELTA-SHIELD-LOCKED` | **DOI:** [10.5281/zenodo.24041851](https://doi.org/10.5281/zenodo.24041851)
 * **Assurance Standard:** Coq 8.18.0 kernel validation via `coqchk`; `Print Assumptions == ∅` for scoped theorems
 * **Proof Receipt:** [`docs/attestations/REFINEMENT-AUDIT-2026-V1.json`](https://github.com/trencinodin-stack/arcstone-refinement-harness/blob/main/docs/attestations/REFINEMENT-AUDIT-2026-V1.json) (`REFINEMENT-PROOF-CHAIN-CLOSED`)
 * **Machine Discovery:** [`MACHINEFIRST.md`](https://github.com/trencinodin-stack/arcstone-refinement-harness/blob/main/MACHINEFIRST.md) (`v0.1.2`), `/llms.txt`, and `/AGENTS.md`
@@ -557,7 +557,7 @@ The `#[no_std]` reference implementation executing financial admission invariant
 
 * **Charter Reference:** `ARC-CHARTER-2026-ELEV01` (`CHARTER.md`)
 
-* **Anchor:** `A-77-DELTA-SHIELD-LOCKED` | **DOI:** [10.5281/zenodo.23371581](https://doi.org/10.5281/zenodo.23371581) *(shared academic/realization suite record)*
+* **Anchor:** `A-77-DELTA-SHIELD-LOCKED` | **DOI:** [10.5281/zenodo.23371581](https://doi.org/10.5281/zenodo.23371581)
 
 The executable benchmark associated with the DAE academic suite (`ARC-SPEC-2026-EDU-01..09`). Mechanizes credential assurance tiers (ACS-1 through ACS-4), with Coq verification (`Print Assumptions == ∅`), freestanding `#![no_std]` heap-free execution on critical paths ($M_{\mathrm{alloc}} = 0\text{ B}$), and Groth16 zero-knowledge telemetry commitments (`zk/dae_verifier.circom`).
 
