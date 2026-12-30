@@ -54,7 +54,7 @@ Full abstracts, ISBN/ASIN metadata, JSON attestations, and topology live on [adm
 | **Supporting DOIs** | [`23967282`](https://doi.org/10.5281/zenodo.23967282) (DAE) · [`23602191`](https://doi.org/10.5281/zenodo.23602191) (AEA) · [`23602603`](https://doi.org/10.5281/zenodo.23602603) (Schema-005) · [`23574285`](https://doi.org/10.5281/zenodo.23574285) (Inverse Spec) · [`23525986`](https://doi.org/10.5281/zenodo.23525986) (Functorial Order) |
 | **Confidence Function** | $K(S) = \frac{D_{\mathrm{inv}}(S) + C_{\mathrm{alg}}(S)}{1 + H_{\mathrm{sem}}(S)}$ |
 | **Verification Artifacts** | `dae_pedagogy_v1.json` · `dae_invariants.v` · `dae_verifier.circom` |
-| **Exit-Code Mapping** | Lattice $\operatorname{Im}(\Phi)$: `0` (`PASS`) < `12` (`PWC`) < `30` (`CORRUPT`) < `32` (`REFUSAL`) < `40` (`BREACH`) · Internal yield (outside $\operatorname{Im}(\Phi)$): `10` (`FREEZE`) |
+| **Exit-Code Mapping** | Lattice $\mathrm{Im}(\Phi)$: `0` (`PASS`) < `12` (`PWC`) < `30` (`CORRUPT`) < `32` (`REFUSAL`) < `40` (`BREACH`) · Internal yield (outside $\mathrm{Im}(\Phi)$): `10` (`FREEZE`) |
 
 ## Companion & Executive Series (Zenodo)
 
