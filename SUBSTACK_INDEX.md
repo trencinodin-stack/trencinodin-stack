@@ -1,13 +1,14 @@
 # Arcstone Research — Substack Index (`founderarcstoneos.substack.com`)
 
 > **Master Anchor:** `A-77-DELTA-SHIELD-LOCKED` · **Canonical Publication:** [founderarcstoneos.substack.com](https://founderarcstoneos.substack.com/) · **Profile Root:** [`README.md`](./README.md)  
-> **Coverage:** 156 Published Posts (February 15, 2026 – December 28, 2026) · **Scope:** Non-normative expository, architectural, and synthesis essays supporting the Arcstone Computational Spine (ACS). Posts act as a point-in-time record ("rear-view mirror") of framing around publication dates and do not override pinned repository manifests, [`TERMINOLOGY_CROSSWALK.md`](./TERMINOLOGY_CROSSWALK.md), or [`EXTERNAL_CONTRIBUTIONS.md`](./EXTERNAL_CONTRIBUTIONS.md) (external boundary threads are tracked separately under `METHODOLOGY_BOUNDARY_CHECKS.md`). Links and dates are maintained alongside the canonical `posts.csv` export (138 prior rows; `type = newsletter`, `is_published = True`, plus December 2026 publications).
+> **Coverage:** 157 Published Posts (February 15, 2026 – December 30, 2026) · **Scope:** Non-normative expository, architectural, and synthesis essays supporting the Arcstone Computational Spine (ACS). Posts act as a point-in-time record ("rear-view mirror") of framing around publication dates and do not override pinned repository manifests, [`TERMINOLOGY_CROSSWALK.md`](./TERMINOLOGY_CROSSWALK.md), or [`EXTERNAL_CONTRIBUTIONS.md`](./EXTERNAL_CONTRIBUTIONS.md) (external boundary threads are tracked separately under `METHODOLOGY_BOUNDARY_CHECKS.md`). Links and dates are maintained alongside the canonical `posts.csv` export (138 prior rows; `type = newsletter`, `is_published = True`, plus December 2026 publications).
 
 ---
 
 ## 🧭 Curated Reading Tracks
 
 ### Track 1: Start Here — Executive Overviews & Core Thesis
+- **2026-12-30** — [Matching the Brief vs. Fitting Reality: Why Passing the Check Isn’t Enough](https://founderarcstoneos.substack.com/p/matching-the-brief-vs-fitting-reality) *(Non-normative DISCOVERY commentary on boundary states, 2×2 seam matrix, everyday mismatch scenarios—documentary, map ETA, grading rubric, invoice/receipt—and an incognito AI Seam Test; anchored to `A-77-DELTA-SHIELD-LOCKED` · `ARC-ERR-2026-001` provenance pointer only; not formal proof, audit, conformance, or legal, financial, HR, or engineering advice)*
 - **2026-12-27** — [The 50-Year Org Chart: What Happens When AI and Formal Verification Reprice Corporate Bureaucracy](https://founderarcstoneos.substack.com/p/the-50-year-org-chart-what-happens) *(Non-normative economic & architectural commentary on AI drafting vs. verification boundaries, `S ≈ R` / `I ⊑ S`, `C_ops = 0`, TOCTOU, Approval-to-Commit Drift, and fiduciary accountability; anchored to `A-77-DELTA-SHIELD-LOCKED` · `ARC-ERR-2026-001` provenance pointer only; not audited payroll, BLS filings, legal or financial advice, or formal proof certification)*
 - **2026-12-27** — [The $2.8 Million Engineering Department a Lean Team Can Now Challenge](https://founderarcstoneos.substack.com/p/the-28-million-engineering-department) *(Non-normative economic & architectural commentary examining a modeled 9-discipline specialist org at ~$2.83M/yr cash burn vs. AI drafting, deterministic verification airlocks, and verification-cost inversion; anchored to `A-77-DELTA-SHIELD-LOCKED` · `ARC-ERR-2026-001` provenance pointer only; modeled cash-salary estimates exclude equity and are not audited payroll, financial advice, or formal proof certification)*
 - **2026-12-11** — [The Commitment–Correction Gap: A Unified Architecture for Bounded AI & Sovereign Substrate Governance](https://founderarcstoneos.substack.com/p/the-commitmentcorrection-gap-a-unified) *(Non-normative conceptual synthesis uniting five works across a vertical stack around the stylized timing heuristic C = [ve · (τd + τa + τh)] / B, examining exposure accumulation velocity ve, detection latency τd, authority latency τa, enforcement latency τh, and loss-absorption capacity B, five boundary design patterns, and bounded execution under uncertainty; conceptual heuristic only, not a formal proof, forecast, legal or financial advice, or guarantee)*
@@ -76,9 +77,10 @@
 
 ---
 
-## 📚 Complete Chronological Archive (156 Published Posts)
+## 📚 Complete Chronological Archive (157 Published Posts)
 
-### December 2026 (18 Posts)
+### December 2026 (19 Posts)
+- **2026-12-30** — [Matching the Brief vs. Fitting Reality: Why Passing the Check Isn’t Enough](https://founderarcstoneos.substack.com/p/matching-the-brief-vs-fitting-reality) *(DISCOVERY commentary — non-normative; no formal proof, audit, or conformance claim)*
 - **2026-12-28** — [The Verification Bottleneck: Why Cheap AI Code May Create a New Trust Industry](https://founderarcstoneos.substack.com/p/the-verification-bottleneck-why-cheap) *(DISCOVERY commentary — non-normative; COI disclosed for Arcstone Adaptive Science Systems, Inc.; no audit or certification)*
 - **2026-12-27** — [The 50-Year Org Chart: What Happens When AI and Formal Verification Reprice Corporate Bureaucracy](https://founderarcstoneos.substack.com/p/the-50-year-org-chart-what-happens)
 - **2026-12-27** — [The $2.8 Million Engineering Department a Lean Team Can Now Challenge](https://founderarcstoneos.substack.com/p/the-28-million-engineering-department)
@@ -242,8 +244,3 @@
 - **2026-02-17** — [AI Slop Is a Feeling, Not a Category](https://founderarcstoneos.substack.com/p/ai-slop-is-a-feeling-not-a-category)
 - **2026-02-16** — [A Structural Mistake I Keep Seeing: When Explanation Replaces Justification](https://founderarcstoneos.substack.com/p/a-structural-mistake-i-keep-seeing)
 - **2026-02-15** — [An Orientation for Readers: Scope, Method, and Restraints](https://founderarcstoneos.substack.com/p/an-orientation-for-readers-scope)
-
-
-
-
-
